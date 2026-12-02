@@ -7,6 +7,8 @@ import json
 import os
 from pathlib import Path
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -21,8 +23,20 @@ def request(path, token):
         'X-GitHub-Api-Version': '2026-03-10',
         'User-Agent': 'profile-language-chart',
     })
-    with urllib.request.urlopen(req, timeout=45) as response:
-        return json.load(response)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=45) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code >= 500 and attempt < 2:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+        except urllib.error.URLError:
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+                continue
+            raise
 
 
 def collect(owner, token, api=request):
@@ -74,7 +88,7 @@ def render(totals):
 
 
 def main():
-    token = os.environ.get('PROFILE_STATS_TOKEN')
+    token = (os.environ.get('PROFILE_STATS_TOKEN') or '').strip()
     if not token:
         raise ValueError('Missing token')
     owner = os.environ.get('PROFILE_OWNER', 'alyasewar')
@@ -93,6 +107,15 @@ def main():
 if __name__ == '__main__':
     try:
         main()
+    except urllib.error.HTTPError as exc:
+        # Never log URLs or response details that could include private repo names.
+        if exc.code == 401:
+            print('Language refresh failed (HTTP 401): PROFILE_STATS_TOKEN is expired, revoked, or invalid. Renew it and update the repository secret. No partial results committed.', file=sys.stderr)
+        elif exc.code == 403:
+            print('Language refresh failed (HTTP 403): PROFILE_STATS_TOKEN lacks required permissions (needs Metadata: Read-only) or hit an API rate limit. No partial results committed.', file=sys.stderr)
+        else:
+            print(f'Language refresh failed (HTTP {exc.code}). Check API availability and PROFILE_STATS_TOKEN. No partial results committed.', file=sys.stderr)
+        sys.exit(1)
     except Exception:
         # Exceptions can contain private repository URLs; do not print them.
         print('Language refresh failed. Check PROFILE_STATS_TOKEN access/expiry, API availability, and README markers. No partial results committed.', file=sys.stderr)
