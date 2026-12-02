@@ -1,7 +1,7 @@
 # Enable your private + public language chart
 
 1. Create a fine-grained personal access token at https://github.com/settings/personal-access-tokens/new.
-2. Choose resource owner **alyasewar**, repository access **All repositories** (so newly created repositories are included), and only **Metadata: Read-only** repository permission. Set an expiration you are comfortable renewing. No code contents or write permission is needed for reading language totals.
+2. Choose resource owner **alyasewar**, repository access **All repositories** (so private and newly created repositories are included), and under **Repository permissions** add one read-only permission such as **Commit statuses: Read-only** (GitHub requires at least one repository permission to attach **Metadata: Read-only** and keep **All repositories** instead of reverting to public-only). Set an expiration you are comfortable renewing (e.g. 1 year). No code contents or write permission is needed for reading language totals.
 3. At https://github.com/alyasewar/alyasewar/settings/secrets/actions create a repository secret named **PROFILE_STATS_TOKEN** and paste the token there. Do not put it in the README or chat.
 4. Open https://github.com/alyasewar/alyasewar/actions/workflows/languages.yml and select **Run workflow** on main.
 
