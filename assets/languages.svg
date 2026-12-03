@@ -7,63 +7,63 @@
 <text x="30" y="65" font-size="12" fill="#9daac0">PUBLIC + PRIVATE · LANGUAGE MIX BY CODE SIZE</text>
 <text x="30" y="100" font-size="14">TypeScript</text>
 <rect x="225" y="88" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="88" width="198.792" height="12" rx="6" fill="hsl(36,75%,68%)"/>
-<text x="765" y="100" text-anchor="end" font-size="13" fill="#c5cee0">43.7%</text>
+<rect x="225" y="88" width="183.365" height="12" rx="6" fill="hsl(36,75%,68%)"/>
+<text x="765" y="100" text-anchor="end" font-size="13" fill="#c5cee0">40.3%</text>
 <text x="30" y="142" font-size="14">HTML</text>
 <rect x="225" y="130" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="130" width="79.528" height="12" rx="6" fill="hsl(229,75%,68%)"/>
-<text x="765" y="142" text-anchor="end" font-size="13" fill="#c5cee0">17.5%</text>
-<text x="30" y="184" font-size="14">Jupyter Notebook</text>
+<rect x="225" y="130" width="78.158" height="12" rx="6" fill="hsl(229,75%,68%)"/>
+<text x="765" y="142" text-anchor="end" font-size="13" fill="#c5cee0">17.2%</text>
+<text x="30" y="184" font-size="14">JavaScript</text>
 <rect x="225" y="172" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="172" width="51.075" height="12" rx="6" fill="hsl(16,75%,68%)"/>
-<text x="765" y="184" text-anchor="end" font-size="13" fill="#c5cee0">11.2%</text>
-<text x="30" y="226" font-size="14">Python</text>
+<rect x="225" y="172" width="65.371" height="12" rx="6" fill="hsl(88,75%,68%)"/>
+<text x="765" y="184" text-anchor="end" font-size="13" fill="#c5cee0">14.4%</text>
+<text x="30" y="226" font-size="14">Jupyter Notebook</text>
 <rect x="225" y="214" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="214" width="43.822" height="12" rx="6" fill="hsl(15,75%,68%)"/>
-<text x="765" y="226" text-anchor="end" font-size="13" fill="#c5cee0">9.6%</text>
-<text x="30" y="268" font-size="14">JavaScript</text>
+<rect x="225" y="214" width="47.001" height="12" rx="6" fill="hsl(16,75%,68%)"/>
+<text x="765" y="226" text-anchor="end" font-size="13" fill="#c5cee0">10.3%</text>
+<text x="30" y="268" font-size="14">Python</text>
 <rect x="225" y="256" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="256" width="40.662" height="12" rx="6" fill="hsl(88,75%,68%)"/>
-<text x="765" y="268" text-anchor="end" font-size="13" fill="#c5cee0">8.9%</text>
+<rect x="225" y="256" width="42.317" height="12" rx="6" fill="hsl(15,75%,68%)"/>
+<text x="765" y="268" text-anchor="end" font-size="13" fill="#c5cee0">9.3%</text>
 <text x="30" y="310" font-size="14">CSS</text>
 <rect x="225" y="298" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="298" width="25.753" height="12" rx="6" fill="hsl(148,75%,68%)"/>
-<text x="765" y="310" text-anchor="end" font-size="13" fill="#c5cee0">5.7%</text>
+<rect x="225" y="298" width="24.619" height="12" rx="6" fill="hsl(148,75%,68%)"/>
+<text x="765" y="310" text-anchor="end" font-size="13" fill="#c5cee0">5.4%</text>
 <text x="30" y="352" font-size="14">Rust</text>
 <rect x="225" y="340" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="340" width="4.923" height="12" rx="6" fill="hsl(329,75%,68%)"/>
-<text x="765" y="352" text-anchor="end" font-size="13" fill="#c5cee0">1.1%</text>
+<rect x="225" y="340" width="4.531" height="12" rx="6" fill="hsl(329,75%,68%)"/>
+<text x="765" y="352" text-anchor="end" font-size="13" fill="#c5cee0">1.0%</text>
 <text x="30" y="394" font-size="14">C++</text>
 <rect x="225" y="382" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="382" width="3.667" height="12" rx="6" fill="hsl(31,75%,68%)"/>
-<text x="765" y="394" text-anchor="end" font-size="13" fill="#c5cee0">0.8%</text>
+<rect x="225" y="382" width="3.375" height="12" rx="6" fill="hsl(31,75%,68%)"/>
+<text x="765" y="394" text-anchor="end" font-size="13" fill="#c5cee0">0.7%</text>
 <text x="30" y="436" font-size="14">TeX</text>
 <rect x="225" y="424" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="424" width="2.818" height="12" rx="6" fill="hsl(271,75%,68%)"/>
+<rect x="225" y="424" width="2.593" height="12" rx="6" fill="hsl(271,75%,68%)"/>
 <text x="765" y="436" text-anchor="end" font-size="13" fill="#c5cee0">0.6%</text>
 <text x="30" y="478" font-size="14">TSQL</text>
 <rect x="225" y="466" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="466" width="1.654" height="12" rx="6" fill="hsl(271,75%,68%)"/>
-<text x="765" y="478" text-anchor="end" font-size="13" fill="#c5cee0">0.4%</text>
+<rect x="225" y="466" width="1.522" height="12" rx="6" fill="hsl(271,75%,68%)"/>
+<text x="765" y="478" text-anchor="end" font-size="13" fill="#c5cee0">0.3%</text>
 <text x="30" y="520" font-size="14">Shell</text>
 <rect x="225" y="508" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="508" width="1.184" height="12" rx="6" fill="hsl(288,75%,68%)"/>
-<text x="765" y="520" text-anchor="end" font-size="13" fill="#c5cee0">0.3%</text>
+<rect x="225" y="508" width="1.115" height="12" rx="6" fill="hsl(288,75%,68%)"/>
+<text x="765" y="520" text-anchor="end" font-size="13" fill="#c5cee0">0.2%</text>
 <text x="30" y="562" font-size="14">Objective-C++</text>
 <rect x="225" y="550" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="550" width="0.497" height="12" rx="6" fill="hsl(203,75%,68%)"/>
+<rect x="225" y="550" width="0.458" height="12" rx="6" fill="hsl(203,75%,68%)"/>
 <text x="765" y="562" text-anchor="end" font-size="13" fill="#c5cee0">0.1%</text>
 <text x="30" y="604" font-size="14">Vue</text>
 <rect x="225" y="592" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="592" width="0.325" height="12" rx="6" fill="hsl(146,75%,68%)"/>
+<rect x="225" y="592" width="0.299" height="12" rx="6" fill="hsl(146,75%,68%)"/>
 <text x="765" y="604" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
 <text x="30" y="646" font-size="14">C</text>
 <rect x="225" y="634" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="634" width="0.157" height="12" rx="6" fill="hsl(64,75%,68%)"/>
+<rect x="225" y="634" width="0.144" height="12" rx="6" fill="hsl(64,75%,68%)"/>
 <text x="765" y="646" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
 <text x="30" y="688" font-size="14">CMake</text>
 <rect x="225" y="676" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="676" width="0.142" height="12" rx="6" fill="hsl(298,75%,68%)"/>
+<rect x="225" y="676" width="0.131" height="12" rx="6" fill="hsl(298,75%,68%)"/>
 <text x="765" y="688" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="750" font-size="12" fill="#9daac0">Updated 2026-12-02 UTC · Includes archived repos · Excludes forks</text>
+<text x="30" y="750" font-size="12" fill="#9daac0">Updated 2026-12-03 UTC · Includes archived repos · Excludes forks</text>
 </g></svg>
