@@ -5,89 +5,89 @@
 <g font-family="system-ui, sans-serif" fill="#f0f3fa">
 <text x="30" y="40" font-size="22" font-weight="700">What I build with</text>
 <text x="30" y="65" font-size="12" fill="#9daac0">PUBLIC + PRIVATE · LANGUAGE MIX BY CODE SIZE</text>
-<text x="30" y="100" font-size="14">TypeScript</text>
+<text x="30" y="100" font-size="14">C</text>
 <rect x="225" y="88" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="88" width="195.394" height="12" rx="6" fill="hsl(36,75%,68%)"/>
-<text x="765" y="100" text-anchor="end" font-size="13" fill="#c5cee0">42.9%</text>
-<text x="30" y="142" font-size="14">JavaScript</text>
+<rect x="225" y="88" width="390.951" height="12" rx="6" fill="hsl(64,75%,68%)"/>
+<text x="765" y="100" text-anchor="end" font-size="13" fill="#c5cee0">85.9%</text>
+<text x="30" y="142" font-size="14">TypeScript</text>
 <rect x="225" y="130" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="130" width="82.626" height="12" rx="6" fill="hsl(88,75%,68%)"/>
-<text x="765" y="142" text-anchor="end" font-size="13" fill="#c5cee0">18.2%</text>
-<text x="30" y="184" font-size="14">HTML</text>
+<rect x="225" y="130" width="22.358" height="12" rx="6" fill="hsl(36,75%,68%)"/>
+<text x="765" y="142" text-anchor="end" font-size="13" fill="#c5cee0">4.9%</text>
+<text x="30" y="184" font-size="14">C++</text>
 <rect x="225" y="172" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="172" width="57.155" height="12" rx="6" fill="hsl(229,75%,68%)"/>
-<text x="765" y="184" text-anchor="end" font-size="13" fill="#c5cee0">12.6%</text>
-<text x="30" y="226" font-size="14">Python</text>
+<rect x="225" y="172" width="12.484" height="12" rx="6" fill="hsl(31,75%,68%)"/>
+<text x="765" y="184" text-anchor="end" font-size="13" fill="#c5cee0">2.7%</text>
+<text x="30" y="226" font-size="14">JavaScript</text>
 <rect x="225" y="214" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="214" width="32.725" height="12" rx="6" fill="hsl(15,75%,68%)"/>
-<text x="765" y="226" text-anchor="end" font-size="13" fill="#c5cee0">7.2%</text>
-<text x="30" y="268" font-size="14">Jupyter Notebook</text>
+<rect x="225" y="214" width="9.386" height="12" rx="6" fill="hsl(88,75%,68%)"/>
+<text x="765" y="226" text-anchor="end" font-size="13" fill="#c5cee0">2.1%</text>
+<text x="30" y="268" font-size="14">HTML</text>
 <rect x="225" y="256" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="256" width="27.903" height="12" rx="6" fill="hsl(16,75%,68%)"/>
-<text x="765" y="268" text-anchor="end" font-size="13" fill="#c5cee0">6.1%</text>
-<text x="30" y="310" font-size="14">CSS</text>
+<rect x="225" y="256" width="6.368" height="12" rx="6" fill="hsl(229,75%,68%)"/>
+<text x="765" y="268" text-anchor="end" font-size="13" fill="#c5cee0">1.4%</text>
+<text x="30" y="310" font-size="14">Python</text>
 <rect x="225" y="298" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="298" width="26.493" height="12" rx="6" fill="hsl(148,75%,68%)"/>
-<text x="765" y="310" text-anchor="end" font-size="13" fill="#c5cee0">5.8%</text>
-<text x="30" y="352" font-size="14">Go</text>
+<rect x="225" y="298" width="3.747" height="12" rx="6" fill="hsl(15,75%,68%)"/>
+<text x="765" y="310" text-anchor="end" font-size="13" fill="#c5cee0">0.8%</text>
+<text x="30" y="352" font-size="14">CSS</text>
 <rect x="225" y="340" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="340" width="14.510" height="12" rx="6" fill="hsl(89,75%,68%)"/>
-<text x="765" y="352" text-anchor="end" font-size="13" fill="#c5cee0">3.2%</text>
-<text x="30" y="394" font-size="14">Rust</text>
+<rect x="225" y="340" width="3.364" height="12" rx="6" fill="hsl(148,75%,68%)"/>
+<text x="765" y="352" text-anchor="end" font-size="13" fill="#c5cee0">0.7%</text>
+<text x="30" y="394" font-size="14">Jupyter Notebook</text>
 <rect x="225" y="382" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="382" width="6.637" height="12" rx="6" fill="hsl(329,75%,68%)"/>
-<text x="765" y="394" text-anchor="end" font-size="13" fill="#c5cee0">1.5%</text>
-<text x="30" y="436" font-size="14">SCSS</text>
+<rect x="225" y="382" width="3.020" height="12" rx="6" fill="hsl(16,75%,68%)"/>
+<text x="765" y="394" text-anchor="end" font-size="13" fill="#c5cee0">0.7%</text>
+<text x="30" y="436" font-size="14">Go</text>
 <rect x="225" y="424" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="424" width="5.349" height="12" rx="6" fill="hsl(320,75%,68%)"/>
-<text x="765" y="436" text-anchor="end" font-size="13" fill="#c5cee0">1.2%</text>
-<text x="30" y="478" font-size="14">C++</text>
+<rect x="225" y="424" width="1.570" height="12" rx="6" fill="hsl(89,75%,68%)"/>
+<text x="765" y="436" text-anchor="end" font-size="13" fill="#c5cee0">0.3%</text>
+<text x="30" y="478" font-size="14">Rust</text>
 <rect x="225" y="466" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="466" width="2.004" height="12" rx="6" fill="hsl(31,75%,68%)"/>
-<text x="765" y="478" text-anchor="end" font-size="13" fill="#c5cee0">0.4%</text>
-<text x="30" y="520" font-size="14">TeX</text>
+<rect x="225" y="466" width="0.718" height="12" rx="6" fill="hsl(329,75%,68%)"/>
+<text x="765" y="478" text-anchor="end" font-size="13" fill="#c5cee0">0.2%</text>
+<text x="30" y="520" font-size="14">SCSS</text>
 <rect x="225" y="508" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="508" width="1.540" height="12" rx="6" fill="hsl(271,75%,68%)"/>
-<text x="765" y="520" text-anchor="end" font-size="13" fill="#c5cee0">0.3%</text>
-<text x="30" y="562" font-size="14">TSQL</text>
+<rect x="225" y="508" width="0.579" height="12" rx="6" fill="hsl(320,75%,68%)"/>
+<text x="765" y="520" text-anchor="end" font-size="13" fill="#c5cee0">0.1%</text>
+<text x="30" y="562" font-size="14">TeX</text>
 <rect x="225" y="550" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="550" width="0.904" height="12" rx="6" fill="hsl(271,75%,68%)"/>
-<text x="765" y="562" text-anchor="end" font-size="13" fill="#c5cee0">0.2%</text>
-<text x="30" y="604" font-size="14">Shell</text>
+<rect x="225" y="550" width="0.167" height="12" rx="6" fill="hsl(271,75%,68%)"/>
+<text x="765" y="562" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
+<text x="30" y="604" font-size="14">TSQL</text>
 <rect x="225" y="592" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="592" width="0.711" height="12" rx="6" fill="hsl(288,75%,68%)"/>
-<text x="765" y="604" text-anchor="end" font-size="13" fill="#c5cee0">0.2%</text>
-<text x="30" y="646" font-size="14">Objective-C++</text>
+<rect x="225" y="592" width="0.098" height="12" rx="6" fill="hsl(271,75%,68%)"/>
+<text x="765" y="604" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
+<text x="30" y="646" font-size="14">Shell</text>
 <rect x="225" y="634" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="634" width="0.272" height="12" rx="6" fill="hsl(203,75%,68%)"/>
+<rect x="225" y="634" width="0.077" height="12" rx="6" fill="hsl(288,75%,68%)"/>
 <text x="765" y="646" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="688" font-size="14">PLpgSQL</text>
+<text x="30" y="688" font-size="14">Objective-C++</text>
 <rect x="225" y="676" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="676" width="0.233" height="12" rx="6" fill="hsl(138,75%,68%)"/>
+<rect x="225" y="676" width="0.029" height="12" rx="6" fill="hsl(203,75%,68%)"/>
 <text x="765" y="688" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="730" font-size="14">Vue</text>
+<text x="30" y="730" font-size="14">PLpgSQL</text>
 <rect x="225" y="718" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="718" width="0.177" height="12" rx="6" fill="hsl(146,75%,68%)"/>
+<rect x="225" y="718" width="0.025" height="12" rx="6" fill="hsl(138,75%,68%)"/>
 <text x="765" y="730" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="772" font-size="14">Swift</text>
+<text x="30" y="772" font-size="14">Vue</text>
 <rect x="225" y="760" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="760" width="0.127" height="12" rx="6" fill="hsl(106,75%,68%)"/>
+<rect x="225" y="760" width="0.019" height="12" rx="6" fill="hsl(146,75%,68%)"/>
 <text x="765" y="772" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="814" font-size="14">C</text>
+<text x="30" y="814" font-size="14">CMake</text>
 <rect x="225" y="802" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="802" width="0.086" height="12" rx="6" fill="hsl(64,75%,68%)"/>
+<rect x="225" y="802" width="0.017" height="12" rx="6" fill="hsl(298,75%,68%)"/>
 <text x="765" y="814" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="856" font-size="14">CMake</text>
+<text x="30" y="856" font-size="14">Swift</text>
 <rect x="225" y="844" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="844" width="0.078" height="12" rx="6" fill="hsl(298,75%,68%)"/>
+<rect x="225" y="844" width="0.014" height="12" rx="6" fill="hsl(106,75%,68%)"/>
 <text x="765" y="856" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
 <text x="30" y="898" font-size="14">Makefile</text>
 <rect x="225" y="886" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="886" width="0.065" height="12" rx="6" fill="hsl(287,75%,68%)"/>
+<rect x="225" y="886" width="0.008" height="12" rx="6" fill="hsl(287,75%,68%)"/>
 <text x="765" y="898" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
 <text x="30" y="940" font-size="14">Dockerfile</text>
 <rect x="225" y="928" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="928" width="0.012" height="12" rx="6" fill="hsl(54,75%,68%)"/>
+<rect x="225" y="928" width="0.001" height="12" rx="6" fill="hsl(54,75%,68%)"/>
 <text x="765" y="940" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="1002" font-size="12" fill="#9daac0">Updated 2026-12-15 UTC · Includes archived repos · Excludes forks</text>
+<text x="30" y="1002" font-size="12" fill="#9daac0">Updated 2026-12-16 UTC · Includes archived repos · Excludes forks</text>
 </g></svg>
