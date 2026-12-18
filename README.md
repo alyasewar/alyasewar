@@ -16,9 +16,22 @@
 
 <!-- LANGUAGES:START -->
 
-![Languages across my public and private repositories](assets/languages.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />
+    <img alt="Languages I build with across public and private repositories" src="assets/languages-dark.svg" />
+  </picture>
+</p>
 
-<sub>Refreshed daily. Percentages reflect code size, not coding time or proficiency.</sub>
+<details>
+<summary><sub>How this is estimated (public + private, outlier-resistant)</sub></summary>
+
+<sub>
+Refreshed daily across all accessible owned public and private repositories (forks and this profile repo excluded; private repo names and code are never logged or published). Instead of raw byte totals—which a single vendored or generated repository can skew—each repository's language mix is normalized to 100%, weighted by log-scaled project size (capped at 1 MB) and gentle recency/archive factors.
+</sub>
+
+</details>
 
 <!-- LANGUAGES:END -->
 

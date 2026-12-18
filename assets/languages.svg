@@ -1,93 +1,288 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1027" viewBox="0 0 800 1027" role="img" aria-labelledby="title desc">
-<title id="title">Languages across my repositories</title>
-<desc id="desc">Percentage of GitHub-detected code bytes across accessible owned public and private repositories. Forks and the profile repository excluded.</desc>
-<rect width="800" height="1027" rx="20" fill="#10151f"/>
-<g font-family="system-ui, sans-serif" fill="#f0f3fa">
-<text x="30" y="40" font-size="22" font-weight="700">What I build with</text>
-<text x="30" y="65" font-size="12" fill="#9daac0">PUBLIC + PRIVATE · LANGUAGE MIX BY CODE SIZE</text>
-<text x="30" y="100" font-size="14">C</text>
-<rect x="225" y="88" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="88" width="390.951" height="12" rx="6" fill="hsl(64,75%,68%)"/>
-<text x="765" y="100" text-anchor="end" font-size="13" fill="#c5cee0">85.9%</text>
-<text x="30" y="142" font-size="14">TypeScript</text>
-<rect x="225" y="130" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="130" width="22.358" height="12" rx="6" fill="hsl(36,75%,68%)"/>
-<text x="765" y="142" text-anchor="end" font-size="13" fill="#c5cee0">4.9%</text>
-<text x="30" y="184" font-size="14">C++</text>
-<rect x="225" y="172" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="172" width="12.484" height="12" rx="6" fill="hsl(31,75%,68%)"/>
-<text x="765" y="184" text-anchor="end" font-size="13" fill="#c5cee0">2.7%</text>
-<text x="30" y="226" font-size="14">JavaScript</text>
-<rect x="225" y="214" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="214" width="9.386" height="12" rx="6" fill="hsl(88,75%,68%)"/>
-<text x="765" y="226" text-anchor="end" font-size="13" fill="#c5cee0">2.1%</text>
-<text x="30" y="268" font-size="14">HTML</text>
-<rect x="225" y="256" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="256" width="6.368" height="12" rx="6" fill="hsl(229,75%,68%)"/>
-<text x="765" y="268" text-anchor="end" font-size="13" fill="#c5cee0">1.4%</text>
-<text x="30" y="310" font-size="14">Python</text>
-<rect x="225" y="298" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="298" width="3.747" height="12" rx="6" fill="hsl(15,75%,68%)"/>
-<text x="765" y="310" text-anchor="end" font-size="13" fill="#c5cee0">0.8%</text>
-<text x="30" y="352" font-size="14">CSS</text>
-<rect x="225" y="340" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="340" width="3.364" height="12" rx="6" fill="hsl(148,75%,68%)"/>
-<text x="765" y="352" text-anchor="end" font-size="13" fill="#c5cee0">0.7%</text>
-<text x="30" y="394" font-size="14">Jupyter Notebook</text>
-<rect x="225" y="382" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="382" width="3.020" height="12" rx="6" fill="hsl(16,75%,68%)"/>
-<text x="765" y="394" text-anchor="end" font-size="13" fill="#c5cee0">0.7%</text>
-<text x="30" y="436" font-size="14">Go</text>
-<rect x="225" y="424" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="424" width="1.570" height="12" rx="6" fill="hsl(89,75%,68%)"/>
-<text x="765" y="436" text-anchor="end" font-size="13" fill="#c5cee0">0.3%</text>
-<text x="30" y="478" font-size="14">Rust</text>
-<rect x="225" y="466" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="466" width="0.718" height="12" rx="6" fill="hsl(329,75%,68%)"/>
-<text x="765" y="478" text-anchor="end" font-size="13" fill="#c5cee0">0.2%</text>
-<text x="30" y="520" font-size="14">SCSS</text>
-<rect x="225" y="508" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="508" width="0.579" height="12" rx="6" fill="hsl(320,75%,68%)"/>
-<text x="765" y="520" text-anchor="end" font-size="13" fill="#c5cee0">0.1%</text>
-<text x="30" y="562" font-size="14">TeX</text>
-<rect x="225" y="550" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="550" width="0.167" height="12" rx="6" fill="hsl(271,75%,68%)"/>
-<text x="765" y="562" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="604" font-size="14">TSQL</text>
-<rect x="225" y="592" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="592" width="0.098" height="12" rx="6" fill="hsl(271,75%,68%)"/>
-<text x="765" y="604" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="646" font-size="14">Shell</text>
-<rect x="225" y="634" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="634" width="0.077" height="12" rx="6" fill="hsl(288,75%,68%)"/>
-<text x="765" y="646" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="688" font-size="14">Objective-C++</text>
-<rect x="225" y="676" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="676" width="0.029" height="12" rx="6" fill="hsl(203,75%,68%)"/>
-<text x="765" y="688" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="730" font-size="14">PLpgSQL</text>
-<rect x="225" y="718" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="718" width="0.025" height="12" rx="6" fill="hsl(138,75%,68%)"/>
-<text x="765" y="730" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="772" font-size="14">Vue</text>
-<rect x="225" y="760" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="760" width="0.019" height="12" rx="6" fill="hsl(146,75%,68%)"/>
-<text x="765" y="772" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="814" font-size="14">CMake</text>
-<rect x="225" y="802" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="802" width="0.017" height="12" rx="6" fill="hsl(298,75%,68%)"/>
-<text x="765" y="814" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="856" font-size="14">Swift</text>
-<rect x="225" y="844" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="844" width="0.014" height="12" rx="6" fill="hsl(106,75%,68%)"/>
-<text x="765" y="856" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="898" font-size="14">Makefile</text>
-<rect x="225" y="886" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="886" width="0.008" height="12" rx="6" fill="hsl(287,75%,68%)"/>
-<text x="765" y="898" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="940" font-size="14">Dockerfile</text>
-<rect x="225" y="928" width="455" height="12" rx="6" fill="#252e3e"/>
-<rect x="225" y="928" width="0.001" height="12" rx="6" fill="hsl(54,75%,68%)"/>
-<text x="765" y="940" text-anchor="end" font-size="13" fill="#c5cee0">&lt;0.1%</text>
-<text x="30" y="1002" font-size="12" fill="#9daac0">Updated 2026-12-17 UTC · Includes archived repos · Excludes forks</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="548" viewBox="0 0 880 548" role="img" aria-labelledby="d_title d_desc">
+<title id="d_title">Languages I build with across public and private repositories</title>
+<desc id="d_desc">Outlier-resistant weighted language mix across 53 accessible owned repositories (48 private, 5 public), updated 2026-12-18 UTC.</desc>
+<defs>
+<linearGradient id="d_bg" x1="0" y1="0" x2="0.4" y2="1">
+  <stop offset="0%" stop-color="#0d1220"/>
+  <stop offset="100%" stop-color="#080b14"/>
+</linearGradient>
+<linearGradient id="d_frame" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="rgba(255,255,255,0.13)"/>
+  <stop offset="100%" stop-color="rgba(255,255,255,0.04)"/>
+</linearGradient>
+<radialGradient id="d_glow1" cx="12%" cy="8%" r="46%">
+  <stop offset="0%" stop-color="#3178c6" stop-opacity="0.16"/>
+  <stop offset="100%" stop-color="#3178c6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="d_glow2" cx="88%" cy="14%" r="42%">
+  <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.13"/>
+  <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="d_glow3" cx="84%" cy="92%" r="36%">
+  <stop offset="0%" stop-color="#f472b6" stop-opacity="0.07"/>
+  <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="d_privGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#8b5cf6"/>
+  <stop offset="100%" stop-color="#6366f1"/>
+</linearGradient>
+<linearGradient id="d_pubGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#22d3ee"/>
+  <stop offset="100%" stop-color="#10b981"/>
+</linearGradient>
+<linearGradient id="d_velGrad" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#22d3ee"/>
+  <stop offset="100%" stop-color="#10b981"/>
+</linearGradient>
+<pattern id="d_dots" width="22" height="22" patternUnits="userSpaceOnUse">
+  <circle cx="1.5" cy="1.5" r="1" fill="rgba(255,255,255,0.045)"/>
+</pattern>
+<clipPath id="d_cardClip"><rect x="0.5" y="0.5" width="879" height="547" rx="22"/></clipPath>
+<clipPath id="d_ribbonClip"><rect x="28.0" y="100.0" width="824.0" height="14.0" rx="7"/></clipPath>
+<filter id="d_ribbonBlur" x="-4%" y="-120%" width="108%" height="340%">
+  <feGaussianBlur stdDeviation="7"/>
+</filter>
+<linearGradient id="d_bar0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3178c6"/><stop offset="100%" stop-color="#5e95d2"/></linearGradient>
+<linearGradient id="d_bar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f1e05a"/><stop offset="100%" stop-color="#f4e67e"/></linearGradient>
+<linearGradient id="d_bar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#a47ff7"/></linearGradient>
+<linearGradient id="d_bar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#e34c26"/><stop offset="100%" stop-color="#e97355"/></linearGradient>
+<linearGradient id="d_bar4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3b82f6"/><stop offset="100%" stop-color="#669df7"/></linearGradient>
+<linearGradient id="d_bar5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f34b7d"/><stop offset="100%" stop-color="#f57299"/></linearGradient>
+<linearGradient id="d_bar6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#dea584"/><stop offset="100%" stop-color="#e5b89f"/></linearGradient>
+<linearGradient id="d_bar7" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#94a3b8"/><stop offset="100%" stop-color="#abb7c7"/></linearGradient>
+<linearGradient id="d_bar8" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f05138"/><stop offset="100%" stop-color="#f37763"/></linearGradient>
+</defs>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+  .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+  @keyframes pulseRing { 0% { opacity: 0.6; transform: scale(1); } 70% { opacity: 0; transform: scale(2.15); } 100% { opacity: 0; transform: scale(2.15); } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+</style>
+<g clip-path="url(#d_cardClip)">
+  <rect width="880" height="548" fill="url(#d_bg)"/>
+  <rect width="880" height="548" fill="url(#d_dots)"/>
+  <rect width="880" height="548" fill="url(#d_glow1)"/>
+  <rect width="880" height="548" fill="url(#d_glow2)"/>
+  <rect width="880" height="548" fill="url(#d_glow3)"/>
+</g>
+<rect x="0.5" y="0.5" width="879" height="547" rx="22" fill="none" stroke="url(#d_frame)" stroke-width="1"/>
+<g class="sans">
+  <rect x="28" y="24" width="204" height="22" rx="11" fill="rgba(52,211,153,0.10)" stroke="rgba(52,211,153,0.28)" stroke-width="1"/>
+  <circle cx="41" cy="35" r="3.5" fill="#34d399" class="pulse"/>
+  <circle cx="41" cy="35" r="3.5" fill="#34d399"/>
+  <text x="52" y="38.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.09em" fill="#6ee7b7">LANGUAGE DNA · PUB + PRIV</text>
+  <text x="28" y="75" font-size="25" font-weight="700" letter-spacing="-0.025em" fill="#f8fafc">What I Build With</text>
+  <rect x="494" y="26" width="114" height="52" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.085)" stroke-width="1"/>
+  <text x="508" y="50" class="mono" font-size="20" font-weight="700" fill="#f8fafc">53</text>
+  <text x="508" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#8b9ab5">REPOS ANALYZED</text>
+  <rect x="618" y="26" width="114" height="52" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.085)" stroke-width="1"/>
+  <text x="632" y="50" class="mono" font-size="20" font-weight="700" fill="#38bdf8">40</text>
+  <text x="632" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#8b9ab5">ACTIVE (90D)</text>
+  <rect x="742" y="26" width="110" height="52" rx="12" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.085)" stroke-width="1"/>
+  <text x="756" y="50" class="mono" font-size="20" font-weight="700" fill="#c084fc">21</text>
+  <text x="756" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#8b9ab5">LANGUAGES</text>
+  <g opacity="0.35" filter="url(#d_ribbonBlur)">
+    <rect x="28.00" y="101.00" width="249.99" height="14.00" rx="5" fill="#3178c6"/>
+    <rect x="279.99" y="101.00" width="157.37" height="14.00" rx="5" fill="#f1e05a"/>
+    <rect x="439.36" y="101.00" width="112.11" height="14.00" rx="5" fill="#8b5cf6"/>
+    <rect x="553.46" y="101.00" width="102.33" height="14.00" rx="5" fill="#e34c26"/>
+    <rect x="657.80" y="101.00" width="67.24" height="14.00" rx="5" fill="#3b82f6"/>
+    <rect x="727.03" y="101.00" width="34.85" height="14.00" rx="5" fill="#f34b7d"/>
+    <rect x="763.88" y="101.00" width="24.78" height="14.00" rx="5" fill="#dea584"/>
+    <rect x="790.66" y="101.00" width="23.55" height="14.00" rx="5" fill="#94a3b8"/>
+    <rect x="816.21" y="101.00" width="15.17" height="14.00" rx="5" fill="#f05138"/>
+    <rect x="833.38" y="101.00" width="18.62" height="14.00" rx="5" fill="#475569"/>
+  </g>
+  <rect x="28.0" y="100.0" width="824.0" height="14.0" rx="7" fill="rgba(255,255,255,0.075)"/>
+  <g clip-path="url(#d_ribbonClip)">
+    <rect x="28.00" y="100.00" width="249.99" height="14.00" fill="#3178c6"/>
+    <rect x="279.99" y="100.00" width="157.37" height="14.00" fill="#f1e05a"/>
+    <rect x="439.36" y="100.00" width="112.11" height="14.00" fill="#8b5cf6"/>
+    <rect x="553.46" y="100.00" width="102.33" height="14.00" fill="#e34c26"/>
+    <rect x="657.80" y="100.00" width="67.24" height="14.00" fill="#3b82f6"/>
+    <rect x="727.03" y="100.00" width="34.85" height="14.00" fill="#f34b7d"/>
+    <rect x="763.88" y="100.00" width="24.78" height="14.00" fill="#dea584"/>
+    <rect x="790.66" y="100.00" width="23.55" height="14.00" fill="#94a3b8"/>
+    <rect x="816.21" y="100.00" width="15.17" height="14.00" fill="#f05138"/>
+    <rect x="833.38" y="100.00" width="18.62" height="14.00" fill="#475569"/>
+  </g>
+  <rect x="28" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <circle cx="44" cy="146" r="3.5" fill="#38bdf8"/>
+  <text x="54" y="150" font-size="12" font-weight="600" fill="#f8fafc">Web &amp; UI</text>
+  <text x="280" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#38bdf8">77.6%</text>
+  <text x="42" y="166" font-size="10" fill="#8b9ab5">TypeScript · JavaScript · CSS · HTML</text>
+  <rect x="42" y="172" width="238" height="2.5" rx="1.25" fill="rgba(255,255,255,0.075)"/>
+  <rect x="42" y="172" width="184.75" height="2.5" rx="1.25" fill="#38bdf8"/>
+  <rect x="307" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <circle cx="323" cy="146" r="3.5" fill="#f472b6"/>
+  <text x="333" y="150" font-size="12" font-weight="600" fill="#f8fafc">Systems &amp; Native</text>
+  <text x="559" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#f472b6">12.5%</text>
+  <text x="321" y="166" font-size="10" fill="#8b9ab5">C++ · Rust · C · Swift</text>
+  <rect x="321" y="172" width="238" height="2.5" rx="1.25" fill="rgba(255,255,255,0.075)"/>
+  <rect x="321" y="172" width="29.63" height="2.5" rx="1.25" fill="#f472b6"/>
+  <rect x="586" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <circle cx="602" cy="146" r="3.5" fill="#a78bfa"/>
+  <text x="612" y="150" font-size="12" font-weight="600" fill="#f8fafc">Scripting &amp; Data</text>
+  <text x="838" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#a78bfa">9.9%</text>
+  <text x="600" y="166" font-size="10" fill="#8b9ab5">Python · Jupyter · Go · Shell</text>
+  <rect x="600" y="172" width="238" height="2.5" rx="1.25" fill="rgba(255,255,255,0.075)"/>
+  <rect x="600" y="172" width="23.62" height="2.5" rx="1.25" fill="#a78bfa"/>
+  <rect x="28" y="192" width="522" height="304" rx="16" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <text x="46" y="216" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#8b9ab5">CORE STACK BREAKDOWN</text>
+  <text x="532" y="216" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.06em" fill="#64748b">WEIGHTED SHARE · BREADTH</text>
+  <line x1="46" y1="226" x2="532" y2="226" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <g>
+    <circle cx="50" cy="246" r="7.5" fill="#3178c6" opacity="0.18"/>
+    <circle cx="50" cy="246" r="4" fill="#3178c6"/>
+    <text x="65" y="250" font-size="13" font-weight="600" fill="#f8fafc">TypeScript</text>
+    <rect x="172.0" y="242" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="242" width="224.00" height="8" rx="4" fill="url(#d_bar0)"/>
+    <text x="454" y="250" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">31.0%</text>
+    <text x="532" y="249.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">24 repos</text>
+  </g>
+  <line x1="46" y1="260" x2="532" y2="260" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="274" r="7.5" fill="#f1e05a" opacity="0.18"/>
+    <circle cx="50" cy="274" r="4" fill="#f1e05a"/>
+    <text x="65" y="278" font-size="13" font-weight="600" fill="#f8fafc">JavaScript</text>
+    <rect x="172.0" y="270" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="270" width="141.01" height="8" rx="4" fill="url(#d_bar1)"/>
+    <text x="454" y="278" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">19.5%</text>
+    <text x="532" y="277.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">39 repos</text>
+  </g>
+  <line x1="46" y1="288" x2="532" y2="288" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="302" r="7.5" fill="#8b5cf6" opacity="0.18"/>
+    <circle cx="50" cy="302" r="4" fill="#8b5cf6"/>
+    <text x="65" y="306" font-size="13" font-weight="600" fill="#f8fafc">CSS</text>
+    <rect x="172.0" y="298" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="298" width="100.45" height="8" rx="4" fill="url(#d_bar2)"/>
+    <text x="454" y="306" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">13.9%</text>
+    <text x="532" y="305.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">41 repos</text>
+  </g>
+  <line x1="46" y1="316" x2="532" y2="316" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="330" r="7.5" fill="#e34c26" opacity="0.18"/>
+    <circle cx="50" cy="330" r="4" fill="#e34c26"/>
+    <text x="65" y="334" font-size="13" font-weight="600" fill="#f8fafc">HTML</text>
+    <rect x="172.0" y="326" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="326" width="91.69" height="8" rx="4" fill="url(#d_bar3)"/>
+    <text x="454" y="334" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">12.7%</text>
+    <text x="532" y="333.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">37 repos</text>
+  </g>
+  <line x1="46" y1="344" x2="532" y2="344" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="358" r="7.5" fill="#3b82f6" opacity="0.18"/>
+    <circle cx="50" cy="358" r="4" fill="#3b82f6"/>
+    <text x="65" y="362" font-size="13" font-weight="600" fill="#f8fafc">Python</text>
+    <rect x="172.0" y="354" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="354" width="60.25" height="8" rx="4" fill="url(#d_bar4)"/>
+    <text x="454" y="362" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">8.3%</text>
+    <text x="532" y="361.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">18 repos</text>
+  </g>
+  <line x1="46" y1="372" x2="532" y2="372" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="386" r="7.5" fill="#f34b7d" opacity="0.18"/>
+    <circle cx="50" cy="386" r="4" fill="#f34b7d"/>
+    <text x="65" y="390" font-size="13" font-weight="600" fill="#f8fafc">C++</text>
+    <rect x="172.0" y="382" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="382" width="31.23" height="8" rx="4" fill="url(#d_bar5)"/>
+    <text x="454" y="390" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">4.3%</text>
+    <text x="532" y="389.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">4 repos</text>
+  </g>
+  <line x1="46" y1="400" x2="532" y2="400" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="414" r="7.5" fill="#dea584" opacity="0.18"/>
+    <circle cx="50" cy="414" r="4" fill="#dea584"/>
+    <text x="65" y="418" font-size="13" font-weight="600" fill="#f8fafc">Rust</text>
+    <rect x="172.0" y="410" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="410" width="22.20" height="8" rx="4" fill="url(#d_bar6)"/>
+    <text x="454" y="418" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">3.1%</text>
+    <text x="532" y="417.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">2 repos</text>
+  </g>
+  <line x1="46" y1="428" x2="532" y2="428" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="442" r="7.5" fill="#94a3b8" opacity="0.18"/>
+    <circle cx="50" cy="442" r="4" fill="#94a3b8"/>
+    <text x="65" y="446" font-size="13" font-weight="600" fill="#f8fafc">C</text>
+    <rect x="172.0" y="438" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="438" width="21.10" height="8" rx="4" fill="url(#d_bar7)"/>
+    <text x="454" y="446" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">2.9%</text>
+    <text x="532" y="445.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">3 repos</text>
+  </g>
+  <line x1="46" y1="456" x2="532" y2="456" stroke="rgba(255,255,255,0.075)" stroke-width="0.7" opacity="0.55"/>
+  <g>
+    <circle cx="50" cy="470" r="7.5" fill="#f05138" opacity="0.18"/>
+    <circle cx="50" cy="470" r="4" fill="#f05138"/>
+    <text x="65" y="474" font-size="13" font-weight="600" fill="#f8fafc">Swift</text>
+    <rect x="172.0" y="466" width="224.0" height="8" rx="4" fill="rgba(255,255,255,0.075)"/>
+    <rect x="172.0" y="466" width="13.60" height="8" rx="4" fill="url(#d_bar8)"/>
+    <text x="454" y="474" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#f8fafc">1.9%</text>
+    <text x="532" y="473.5" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">3 repos</text>
+  </g>
+  <rect x="564" y="192" width="288" height="156" rx="16" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <text x="582" y="216" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#8b9ab5">VISIBILITY &amp; MOMENTUM</text>
+  <line x1="582" y1="226" x2="834" y2="226" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="rgba(255,255,255,0.075)" stroke-width="9.5"/>
+  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="url(#d_privGrad)" stroke-width="9.5" stroke-linecap="round" stroke-dasharray="202.24 238.76" stroke-dashoffset="-7.00" transform="rotate(-90 626.0 282.0)"/>
+  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="url(#d_pubGrad)" stroke-width="9.5" stroke-linecap="round" stroke-dasharray="8.52 238.76" stroke-dashoffset="-223.24" transform="rotate(-90 626.0 282.0)"/>
+  <text x="626.0" y="284.0" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#f8fafc">91%</text>
+  <text x="626.0" y="297.0" text-anchor="middle" class="mono" font-size="8" font-weight="600" letter-spacing="0.08em" fill="#8b9ab5">PRIVATE</text>
+  <circle cx="690" cy="252" r="4" fill="#8b5cf6"/>
+  <text x="700" y="256" font-size="11.5" font-weight="500" fill="#cbd5e1">Private</text>
+  <text x="834" y="256" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">48</text>
+  <circle cx="690" cy="274" r="4" fill="#22d3ee"/>
+  <text x="700" y="278" font-size="11.5" font-weight="500" fill="#cbd5e1">Public</text>
+  <text x="834" y="278" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">5</text>
+  <line x1="686" y1="291" x2="834" y2="291" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <text x="686" y="308" class="mono" font-size="9.5" fill="#8b9ab5">90-DAY ACTIVITY</text>
+  <text x="834" y="308" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">75%</text>
+  <rect x="686" y="316" width="148" height="6" rx="3" fill="rgba(255,255,255,0.075)"/>
+  <rect x="686" y="316" width="111.70" height="6" rx="3" fill="url(#d_velGrad)"/>
+  <text x="686" y="335" font-size="9.5" fill="#64748b">40 of 53 repos pushed</text>
+  <rect x="564" y="362" width="288" height="134" rx="16" fill="rgba(255,255,255,0.032)" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <text x="582" y="386" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#8b9ab5">ALSO IN THE TOOLKIT</text>
+  <text x="834" y="386" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#64748b">+12 MORE</text>
+  <line x1="582" y1="396" x2="834" y2="396" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <rect x="582.0" y="407.0" width="58.2" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="591.5" cy="418.0" r="3" fill="#da5b0b"/>
+  <text x="598.5" y="421.2" font-size="10" font-weight="500" fill="#cbd5e1">Jupyter</text>
+  <rect x="645.2" y="407.0" width="34.4" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="654.7" cy="418.0" r="3" fill="#00add8"/>
+  <text x="661.7" y="421.2" font-size="10" font-weight="500" fill="#cbd5e1">Go</text>
+  <rect x="684.6" y="407.0" width="47.0" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="694.1" cy="418.0" r="3" fill="#89e051"/>
+  <text x="701.1" y="421.2" font-size="10" font-weight="500" fill="#cbd5e1">Shell</text>
+  <rect x="736.6" y="407.0" width="61.0" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="746.1" cy="418.0" r="3" fill="#6866fb"/>
+  <text x="753.1" y="421.2" font-size="10" font-weight="500" fill="#cbd5e1">Obj-C++</text>
+  <rect x="582.0" y="436.0" width="40.0" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="591.5" cy="447.0" r="3" fill="#41b883"/>
+  <text x="598.5" y="450.2" font-size="10" font-weight="500" fill="#cbd5e1">Vue</text>
+  <rect x="627.0" y="436.0" width="47.7" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="636.5" cy="447.0" r="3" fill="#c6538c"/>
+  <text x="643.5" y="450.2" font-size="10" font-weight="500" fill="#cbd5e1">SCSS</text>
+  <rect x="679.7" y="436.0" width="40.7" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="689.2" cy="447.0" r="3" fill="#4d9a2a"/>
+  <text x="696.2" y="450.2" font-size="10" font-weight="500" fill="#cbd5e1">TeX</text>
+  <rect x="725.4" y="436.0" width="53.6" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="734.9" cy="447.0" r="3" fill="#da3434"/>
+  <text x="741.9" y="450.2" font-size="10" font-weight="500" fill="#cbd5e1">CMake</text>
+  <rect x="784.0" y="436.0" width="47.7" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="793.5" cy="447.0" r="3" fill="#e38c00"/>
+  <text x="800.5" y="450.2" font-size="10" font-weight="500" fill="#cbd5e1">TSQL</text>
+  <rect x="582.0" y="465.0" width="65.2" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="591.5" cy="476.0" r="3" fill="#336790"/>
+  <text x="598.5" y="479.2" font-size="10" font-weight="500" fill="#cbd5e1">PLpgSQL</text>
+  <rect x="652.2" y="465.0" width="63.4" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="661.7" cy="476.0" r="3" fill="#65a30d"/>
+  <text x="668.7" y="479.2" font-size="10" font-weight="500" fill="#cbd5e1">Makefile</text>
+  <rect x="720.6" y="465.0" width="70.8" height="22.0" rx="11" fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <circle cx="730.1" cy="476.0" r="3" fill="#38bdf8"/>
+  <text x="737.1" y="479.2" font-size="10" font-weight="500" fill="#cbd5e1">Dockerfile</text>
+  <line x1="28" y1="511" x2="852" y2="511" stroke="rgba(255,255,255,0.075)" stroke-width="1"/>
+  <text x="28" y="531" font-size="10.5" fill="#64748b">Weighted by per-repo share · log-scaled size (1 MB cap) · recency · excludes forks</text>
+  <text x="852" y="531" text-anchor="end" class="mono" font-size="10.5" fill="#8b9ab5">Updated 2026-12-18 UTC</text>
+</g>
+</svg>
