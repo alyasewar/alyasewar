@@ -17,7 +17,7 @@ Instead of summing raw bytes—where a single vendored library, generated bundle
 
 ## Privacy & publishing
 
-Only language names, aggregate weighted percentages, aggregate repository counts (total, public/private split, 90-day active count), and the UTC update date are published to `assets/languages-dark.svg`, `assets/languages-light.svg`, and `assets/languages.svg`. Private repository names, URLs, source code, and per-repository breakdowns are never written to the SVGs, README, or workflow logs.
+Only language names, aggregate weighted percentages, aggregate repository counts (total, public/private split, 90-day active count), aggregate 12-month activity counts, and the UTC update date are published to `assets/header-dark.svg`, `assets/header-light.svg`, `assets/languages-dark.svg`, `assets/languages-light.svg`, and `assets/languages.svg`. Private repository names, URLs, source code, and per-repository breakdowns are never written to the SVGs, README, or workflow logs.
 
 The built-in `GITHUB_TOKEN` commits the updated SVGs and `README.md` to this profile repo. An API failure leaves the last published visuals unchanged; expired tokens must be renewed. GitHub can disable scheduled workflows in public repositories after 60 days without activity—re-enable the workflow if needed.
 

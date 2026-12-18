@@ -1,288 +1,444 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="548" viewBox="0 0 880 548" role="img" aria-labelledby="l_title l_desc">
-<title id="l_title">Languages I build with across public and private repositories</title>
-<desc id="l_desc">Outlier-resistant weighted language mix across 53 accessible owned repositories (48 private, 5 public), updated 2026-12-18 UTC.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="dl_title dl_desc">
+<title id="dl_title">Languages I build with — public and private studio analytics</title>
+<desc id="dl_desc">Interactive animated dashboard showing 53 repositories (48 private, 5 public), 40 active in the last 90 days, across 21 languages, updated 2026-12-18 UTC.</desc>
 <defs>
-<linearGradient id="l_bg" x1="0" y1="0" x2="0.4" y2="1">
-  <stop offset="0%" stop-color="#ffffff"/>
-  <stop offset="100%" stop-color="#f6f8fc"/>
+<clipPath id="dl_frameClip"><rect x="0.5" y="0.5" width="899" height="759" rx="20"/></clipPath>
+<linearGradient id="dl_waveA" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#2563eb"/>
+  <stop offset="100%" stop-color="#06b6d4"/>
 </linearGradient>
-<linearGradient id="l_frame" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0%" stop-color="#d8e1ee"/>
-  <stop offset="100%" stop-color="#e2e8f0"/>
+<linearGradient id="dl_waveAFill" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#2563eb" stop-opacity="0.18"/>
+  <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
 </linearGradient>
-<radialGradient id="l_glow1" cx="12%" cy="8%" r="46%">
-  <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.08"/>
-  <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="l_glow2" cx="88%" cy="14%" r="42%">
-  <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.07"/>
-  <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="l_glow3" cx="84%" cy="92%" r="36%">
-  <stop offset="0%" stop-color="#ec4899" stop-opacity="0.04"/>
-  <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
-</radialGradient>
-<linearGradient id="l_privGrad" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#7c3aed"/>
-  <stop offset="100%" stop-color="#4f46e5"/>
+<linearGradient id="dl_waveB" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#d946ef"/>
+  <stop offset="100%" stop-color="#f43f5e"/>
 </linearGradient>
-<linearGradient id="l_pubGrad" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0%" stop-color="#06b6d4"/>
-  <stop offset="100%" stop-color="#10b981"/>
+<linearGradient id="dl_waveBFill" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0%" stop-color="#d946ef" stop-opacity="0.14"/>
+  <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
 </linearGradient>
-<linearGradient id="l_velGrad" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0%" stop-color="#06b6d4"/>
-  <stop offset="100%" stop-color="#10b981"/>
-</linearGradient>
-<pattern id="l_dots" width="22" height="22" patternUnits="userSpaceOnUse">
-  <circle cx="1.5" cy="1.5" r="1" fill="rgba(15,23,42,0.04)"/>
-</pattern>
-<clipPath id="l_cardClip"><rect x="0.5" y="0.5" width="879" height="547" rx="22"/></clipPath>
-<clipPath id="l_ribbonClip"><rect x="28.0" y="100.0" width="824.0" height="14.0" rx="7"/></clipPath>
-<filter id="l_ribbonBlur" x="-4%" y="-120%" width="108%" height="340%">
-  <feGaussianBlur stdDeviation="7"/>
-</filter>
-<linearGradient id="l_bar0" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#3178c6"/><stop offset="100%" stop-color="#4d8acd"/></linearGradient>
-<linearGradient id="l_bar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#ca9a04"/><stop offset="100%" stop-color="#d1a827"/></linearGradient>
-<linearGradient id="l_bar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#8e55ef"/></linearGradient>
-<linearGradient id="l_bar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#e34c26"/><stop offset="100%" stop-color="#e66544"/></linearGradient>
-<linearGradient id="l_bar4" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4378ed"/></linearGradient>
-<linearGradient id="l_bar5" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f34b7d"/><stop offset="100%" stop-color="#f4648f"/></linearGradient>
-<linearGradient id="l_bar6" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#c26d3a"/><stop offset="100%" stop-color="#ca8155"/></linearGradient>
-<linearGradient id="l_bar7" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#475569"/><stop offset="100%" stop-color="#606c7e"/></linearGradient>
-<linearGradient id="l_bar8" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f05138"/><stop offset="100%" stop-color="#f26953"/></linearGradient>
+<clipPath id="dl_k1_d0"><rect x="43.00" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k1_d1"><rect x="60.36" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k2_d0"><rect x="257.00" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k2_d1"><rect x="274.36" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k3_d0"><rect x="471.00" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k3_d1"><rect x="488.36" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k3_d3"><rect x="516.36" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k4_d0"><rect x="685.00" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_k4_d1"><rect x="702.36" y="89.36" width="19.36" height="33.04"/></clipPath>
+<clipPath id="dl_dn_d0"><rect x="125.92" y="270.08" width="23.08" height="40.12"/></clipPath>
+<clipPath id="dl_dn_d1"><rect x="147.00" y="270.08" width="23.08" height="40.12"/></clipPath>
+<clipPath id="dl_yl_d0"><rect x="677.00" y="375.08" width="23.08" height="40.12"/></clipPath>
+<clipPath id="dl_yl_d1"><rect x="698.08" y="375.08" width="23.08" height="40.12"/></clipPath>
 </defs>
 <style>
-  .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
-  .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
-  @keyframes pulseRing { 0% { opacity: 0.6; transform: scale(1); } 70% { opacity: 0; transform: scale(2.15); } 100% { opacity: 0; transform: scale(2.15); } }
-  .pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-  @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif; }
+  .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+  @keyframes pulseDot { 0% { opacity: 0.7; transform: scale(1); } 75% { opacity: 0; transform: scale(2.4); } 100% { opacity: 0; transform: scale(2.4); } }
+  @keyframes odo1 { 0%, 14% { transform: translateY(0); } 28%, 100% { transform: translateY(var(--step)); } }
+  @keyframes odo2 { 0%, 36% { transform: translateY(0); } 50%, 100% { transform: translateY(var(--step)); } }
+  @keyframes odo3 { 0%, 58% { transform: translateY(0); } 72%, 100% { transform: translateY(var(--step)); } }
+  @keyframes odo4 { 0%, 78% { transform: translateY(0); } 92%, 100% { transform: translateY(var(--step)); } }
+  @keyframes capFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+  .pulse { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.5s ease-out infinite; }
+  .odo-1 { animation: odo1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .odo-2 { animation: odo2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .odo-3 { animation: odo3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .odo-4 { animation: odo4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+  .cap-col { animation: capFloat 4.2s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { .pulse, .odo-1, .odo-2, .odo-3, .odo-4, .cap-col { animation: none !important; } }
 </style>
-<g clip-path="url(#l_cardClip)">
-  <rect width="880" height="548" fill="url(#l_bg)"/>
-  <rect width="880" height="548" fill="url(#l_dots)"/>
-  <rect width="880" height="548" fill="url(#l_glow1)"/>
-  <rect width="880" height="548" fill="url(#l_glow2)"/>
-  <rect width="880" height="548" fill="url(#l_glow3)"/>
+<g clip-path="url(#dl_frameClip)">
+  <rect width="900" height="760" fill="#f6f6f3"/>
+  <rect x="0" y="0" width="900" height="46" fill="#ffffff"/>
+  <line x1="0" y1="46" x2="900" y2="46" stroke="#ebebea" stroke-width="1"/>
 </g>
-<rect x="0.5" y="0.5" width="879" height="547" rx="22" fill="none" stroke="url(#l_frame)" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="899" height="759" rx="20" fill="none" stroke="#dcdcd5" stroke-width="1"/>
 <g class="sans">
-  <rect x="28" y="24" width="204" height="22" rx="11" fill="rgba(16,185,129,0.09)" stroke="rgba(16,185,129,0.28)" stroke-width="1"/>
-  <circle cx="41" cy="35" r="3.5" fill="#10b981" class="pulse"/>
-  <circle cx="41" cy="35" r="3.5" fill="#10b981"/>
-  <text x="52" y="38.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.09em" fill="#047857">LANGUAGE DNA · PUB + PRIV</text>
-  <text x="28" y="75" font-size="25" font-weight="700" letter-spacing="-0.025em" fill="#0f172a">What I Build With</text>
-  <rect x="494" y="26" width="114" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="508" y="50" class="mono" font-size="20" font-weight="700" fill="#0f172a">53</text>
-  <text x="508" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#64748b">REPOS ANALYZED</text>
-  <rect x="618" y="26" width="114" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="632" y="50" class="mono" font-size="20" font-weight="700" fill="#0284c7">40</text>
-  <text x="632" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#64748b">ACTIVE (90D)</text>
-  <rect x="742" y="26" width="110" height="52" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="756" y="50" class="mono" font-size="20" font-weight="700" fill="#7c3aed">21</text>
-  <text x="756" y="67" class="mono" font-size="9" font-weight="600" letter-spacing="0.07em" fill="#64748b">LANGUAGES</text>
-  <g opacity="0.18" filter="url(#l_ribbonBlur)">
-    <rect x="28.00" y="101.00" width="249.99" height="14.00" rx="5" fill="#3178c6"/>
-    <rect x="279.99" y="101.00" width="157.37" height="14.00" rx="5" fill="#ca9a04"/>
-    <rect x="439.36" y="101.00" width="112.11" height="14.00" rx="5" fill="#7c3aed"/>
-    <rect x="553.46" y="101.00" width="102.33" height="14.00" rx="5" fill="#e34c26"/>
-    <rect x="657.80" y="101.00" width="67.24" height="14.00" rx="5" fill="#2563eb"/>
-    <rect x="727.03" y="101.00" width="34.85" height="14.00" rx="5" fill="#f34b7d"/>
-    <rect x="763.88" y="101.00" width="24.78" height="14.00" rx="5" fill="#c26d3a"/>
-    <rect x="790.66" y="101.00" width="23.55" height="14.00" rx="5" fill="#475569"/>
-    <rect x="816.21" y="101.00" width="15.17" height="14.00" rx="5" fill="#f05138"/>
-    <rect x="833.38" y="101.00" width="18.62" height="14.00" rx="5" fill="#94a3b8"/>
+  <circle cx="26" cy="23" r="5" fill="#ff5f57"/>
+  <circle cx="44" cy="23" r="5" fill="#febc2e"/>
+  <circle cx="62" cy="23" r="5" fill="#28c840"/>
+  <rect x="92" y="11" width="84" height="24" rx="8" fill="#f1f2f5"/>
+  <text x="134" y="26.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="#111216">Overview</text>
+  <text x="208" y="26.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#6b7280">Stack</text>
+  <text x="268" y="26.5" text-anchor="middle" font-size="11.5" font-weight="500" fill="#6b7280">Activity</text>
+  <circle cx="662" cy="23" r="3.5" fill="#16a34a" class="pulse"/>
+  <circle cx="662" cy="23" r="3.5" fill="#16a34a"/>
+  <text x="673" y="26.5" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.06em" fill="#6b7280">PUBLIC + PRIVATE · SYNCED DAILY</text>
+  <rect x="24" y="60" width="852" height="88" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <line x1="237" y1="74" x2="237" y2="134" stroke="#ebebea" stroke-width="1"/>
+  <line x1="450" y1="74" x2="450" y2="134" stroke="#ebebea" stroke-width="1"/>
+  <line x1="663" y1="74" x2="663" y2="134" stroke="#ebebea" stroke-width="1"/>
+  <text x="44" y="81" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">REPOS ANALYZED</text>
+<g clip-path="url(#dl_k1_d0)">
+  <g class="odo-1" style="--step:-132.16px; animation-delay:0ms">
+    <text x="52.68" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
+    <text x="52.68" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">6</text>
+    <text x="52.68" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">7</text>
+    <text x="52.68" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">8</text>
+    <text x="52.68" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
   </g>
-  <rect x="28.0" y="100.0" width="824.0" height="14.0" rx="7" fill="#e8eef7"/>
-  <g clip-path="url(#l_ribbonClip)">
-    <rect x="28.00" y="100.00" width="249.99" height="14.00" fill="#3178c6"/>
-    <rect x="279.99" y="100.00" width="157.37" height="14.00" fill="#ca9a04"/>
-    <rect x="439.36" y="100.00" width="112.11" height="14.00" fill="#7c3aed"/>
-    <rect x="553.46" y="100.00" width="102.33" height="14.00" fill="#e34c26"/>
-    <rect x="657.80" y="100.00" width="67.24" height="14.00" fill="#2563eb"/>
-    <rect x="727.03" y="100.00" width="34.85" height="14.00" fill="#f34b7d"/>
-    <rect x="763.88" y="100.00" width="24.78" height="14.00" fill="#c26d3a"/>
-    <rect x="790.66" y="100.00" width="23.55" height="14.00" fill="#475569"/>
-    <rect x="816.21" y="100.00" width="15.17" height="14.00" fill="#f05138"/>
-    <rect x="833.38" y="100.00" width="18.62" height="14.00" fill="#94a3b8"/>
+</g>
+<g clip-path="url(#dl_k1_d1)">
+  <g class="odo-1" style="--step:-132.16px; animation-delay:90ms">
+    <text x="70.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="70.04" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="70.04" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
+    <text x="70.04" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">6</text>
+    <text x="70.04" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
   </g>
-  <rect x="28" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="44" cy="146" r="3.5" fill="#0284c7"/>
-  <text x="54" y="150" font-size="12" font-weight="600" fill="#0f172a">Web &amp; UI</text>
-  <text x="280" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#0284c7">77.6%</text>
-  <text x="42" y="166" font-size="10" fill="#64748b">TypeScript · JavaScript · CSS · HTML</text>
-  <rect x="42" y="172" width="238" height="2.5" rx="1.25" fill="#e8eef7"/>
-  <rect x="42" y="172" width="184.75" height="2.5" rx="1.25" fill="#0284c7"/>
-  <rect x="307" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="323" cy="146" r="3.5" fill="#db2777"/>
-  <text x="333" y="150" font-size="12" font-weight="600" fill="#0f172a">Systems &amp; Native</text>
-  <text x="559" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#db2777">12.5%</text>
-  <text x="321" y="166" font-size="10" fill="#64748b">C++ · Rust · C · Swift</text>
-  <rect x="321" y="172" width="238" height="2.5" rx="1.25" fill="#e8eef7"/>
-  <rect x="321" y="172" width="29.63" height="2.5" rx="1.25" fill="#db2777"/>
-  <rect x="586" y="128" width="266" height="50" rx="12" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="602" cy="146" r="3.5" fill="#7c3aed"/>
-  <text x="612" y="150" font-size="12" font-weight="600" fill="#0f172a">Scripting &amp; Data</text>
-  <text x="838" y="150" text-anchor="end" class="mono" font-size="12.5" font-weight="700" fill="#7c3aed">9.9%</text>
-  <text x="600" y="166" font-size="10" fill="#64748b">Python · Jupyter · Go · Shell</text>
-  <rect x="600" y="172" width="238" height="2.5" rx="1.25" fill="#e8eef7"/>
-  <rect x="600" y="172" width="23.62" height="2.5" rx="1.25" fill="#7c3aed"/>
-  <rect x="28" y="192" width="522" height="304" rx="16" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="46" y="216" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#64748b">CORE STACK BREAKDOWN</text>
-  <text x="532" y="216" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.06em" fill="#94a3b8">WEIGHTED SHARE · BREADTH</text>
-  <line x1="46" y1="226" x2="532" y2="226" stroke="#e2e8f0" stroke-width="1"/>
-  <g>
-    <circle cx="50" cy="246" r="7.5" fill="#3178c6" opacity="0.18"/>
-    <circle cx="50" cy="246" r="4" fill="#3178c6"/>
-    <text x="65" y="250" font-size="13" font-weight="600" fill="#0f172a">TypeScript</text>
-    <rect x="172.0" y="242" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="242" width="224.00" height="8" rx="4" fill="url(#l_bar0)"/>
-    <text x="454" y="250" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">31.0%</text>
-    <text x="532" y="249.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">24 repos</text>
+</g>
+  <rect x="44" y="122" width="118" height="18" rx="9" fill="rgba(22,163,74,0.11)"/>
+  <text x="103" y="134" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#15803d">▲ 48 priv · 5 pub</text>
+  <text x="258" y="81" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">ACTIVE (90 DAYS)</text>
+<g clip-path="url(#dl_k2_d0)">
+  <g class="odo-2" style="--step:-132.16px; animation-delay:0ms">
+    <text x="266.68" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="266.68" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
+    <text x="266.68" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">6</text>
+    <text x="266.68" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">7</text>
+    <text x="266.68" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
   </g>
-  <line x1="46" y1="260" x2="532" y2="260" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="274" r="7.5" fill="#ca9a04" opacity="0.18"/>
-    <circle cx="50" cy="274" r="4" fill="#ca9a04"/>
-    <text x="65" y="278" font-size="13" font-weight="600" fill="#0f172a">JavaScript</text>
-    <rect x="172.0" y="270" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="270" width="141.01" height="8" rx="4" fill="url(#l_bar1)"/>
-    <text x="454" y="278" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">19.5%</text>
-    <text x="532" y="277.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">39 repos</text>
+</g>
+<g clip-path="url(#dl_k2_d1)">
+  <g class="odo-2" style="--step:-132.16px; animation-delay:90ms">
+    <text x="284.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">0</text>
+    <text x="284.04" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
+    <text x="284.04" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
+    <text x="284.04" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="284.04" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">0</text>
   </g>
-  <line x1="46" y1="288" x2="532" y2="288" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="302" r="7.5" fill="#7c3aed" opacity="0.18"/>
-    <circle cx="50" cy="302" r="4" fill="#7c3aed"/>
-    <text x="65" y="306" font-size="13" font-weight="600" fill="#0f172a">CSS</text>
-    <rect x="172.0" y="298" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="298" width="100.45" height="8" rx="4" fill="url(#l_bar2)"/>
-    <text x="454" y="306" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">13.9%</text>
-    <text x="532" y="305.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">41 repos</text>
+</g>
+  <rect x="258" y="122" width="110" height="18" rx="9" fill="rgba(22,163,74,0.11)"/>
+  <text x="313" y="134" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#15803d">▲ 75% velocity</text>
+  <text x="472" y="81" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">LEADING STACK</text>
+<g clip-path="url(#dl_k3_d0)">
+  <g class="odo-3" style="--step:-132.16px; animation-delay:0ms">
+    <text x="480.68" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="480.68" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="480.68" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
+    <text x="480.68" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">6</text>
+    <text x="480.68" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
   </g>
-  <line x1="46" y1="316" x2="532" y2="316" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="330" r="7.5" fill="#e34c26" opacity="0.18"/>
-    <circle cx="50" cy="330" r="4" fill="#e34c26"/>
-    <text x="65" y="334" font-size="13" font-weight="600" fill="#0f172a">HTML</text>
-    <rect x="172.0" y="326" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="326" width="91.69" height="8" rx="4" fill="url(#l_bar3)"/>
-    <text x="454" y="334" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">12.7%</text>
-    <text x="532" y="333.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">37 repos</text>
+</g>
+<g clip-path="url(#dl_k3_d1)">
+  <g class="odo-3" style="--step:-132.16px; animation-delay:90ms">
+    <text x="498.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
+    <text x="498.04" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
+    <text x="498.04" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="498.04" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="498.04" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
   </g>
-  <line x1="46" y1="344" x2="532" y2="344" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="358" r="7.5" fill="#2563eb" opacity="0.18"/>
-    <circle cx="50" cy="358" r="4" fill="#2563eb"/>
-    <text x="65" y="362" font-size="13" font-weight="600" fill="#0f172a">Python</text>
-    <rect x="172.0" y="354" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="354" width="60.25" height="8" rx="4" fill="url(#l_bar4)"/>
-    <text x="454" y="362" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">8.3%</text>
-    <text x="532" y="361.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">18 repos</text>
+</g>
+<text x="512.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">.</text>
+<g clip-path="url(#dl_k3_d3)">
+  <g class="odo-3" style="--step:-132.16px; animation-delay:180ms">
+    <text x="526.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">0</text>
+    <text x="526.04" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
+    <text x="526.04" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
+    <text x="526.04" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="526.04" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">0</text>
   </g>
-  <line x1="46" y1="372" x2="532" y2="372" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="386" r="7.5" fill="#f34b7d" opacity="0.18"/>
-    <circle cx="50" cy="386" r="4" fill="#f34b7d"/>
-    <text x="65" y="390" font-size="13" font-weight="600" fill="#0f172a">C++</text>
-    <rect x="172.0" y="382" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="382" width="31.23" height="8" rx="4" fill="url(#l_bar5)"/>
-    <text x="454" y="390" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">4.3%</text>
-    <text x="532" y="389.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">4 repos</text>
+</g>
+<text x="545.64" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">%</text>
+  <rect x="472" y="122" width="116" height="18" rx="9" fill="rgba(37,99,235,0.10)"/>
+  <text x="530" y="134" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#2563eb">TypeScript · #1</text>
+  <text x="686" y="81" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">LANGUAGES USED</text>
+<g clip-path="url(#dl_k4_d0)">
+  <g class="odo-4" style="--step:-132.16px; animation-delay:0ms">
+    <text x="694.68" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
+    <text x="694.68" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="694.68" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="694.68" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">5</text>
+    <text x="694.68" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
   </g>
-  <line x1="46" y1="400" x2="532" y2="400" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="414" r="7.5" fill="#c26d3a" opacity="0.18"/>
-    <circle cx="50" cy="414" r="4" fill="#c26d3a"/>
-    <text x="65" y="418" font-size="13" font-weight="600" fill="#0f172a">Rust</text>
-    <rect x="172.0" y="410" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="410" width="22.20" height="8" rx="4" fill="url(#l_bar6)"/>
-    <text x="454" y="418" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">3.1%</text>
-    <text x="532" y="417.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">2 repos</text>
+</g>
+<g clip-path="url(#dl_k4_d1)">
+  <g class="odo-4" style="--step:-132.16px; animation-delay:90ms">
+    <text x="712.04" y="114.00" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
+    <text x="712.04" y="147.04" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">2</text>
+    <text x="712.04" y="180.08" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">3</text>
+    <text x="712.04" y="213.12" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">4</text>
+    <text x="712.04" y="246.16" text-anchor="middle" class="mono" font-size="28" font-weight="800" fill="#111216">1</text>
   </g>
-  <line x1="46" y1="428" x2="532" y2="428" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="442" r="7.5" fill="#475569" opacity="0.18"/>
-    <circle cx="50" cy="442" r="4" fill="#475569"/>
-    <text x="65" y="446" font-size="13" font-weight="600" fill="#0f172a">C</text>
-    <rect x="172.0" y="438" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="438" width="21.10" height="8" rx="4" fill="url(#l_bar7)"/>
-    <text x="454" y="446" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">2.9%</text>
-    <text x="532" y="445.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">3 repos</text>
+</g>
+  <rect x="686" y="122" width="114" height="18" rx="9" fill="rgba(147,51,234,0.10)"/>
+  <text x="743" y="134" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#7e22ce">● 5 skill axes</text>
+  <rect x="24" y="162" width="248" height="270" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="42" y="187" font-size="13" font-weight="700" fill="#111216">Stack Mix</text>
+  <text x="254" y="187" text-anchor="end" class="mono" font-size="9" font-weight="600" fill="#6b7280">TOP SEGMENTS</text>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#f0f0ec" stroke-width="21"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#2563eb" stroke-width="21" stroke-linecap="round" stroke-dasharray="93.97 464.96" stroke-dashoffset="-0.00" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#eab308" stroke-width="21" stroke-linecap="round" stroke-dasharray="59.15 464.96" stroke-dashoffset="-120.97" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#a855f7" stroke-width="21" stroke-linecap="round" stroke-dasharray="42.14 464.96" stroke-dashoffset="-207.12" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#f94f15" stroke-width="21" stroke-linecap="round" stroke-dasharray="38.46 464.96" stroke-dashoffset="-276.25" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#0891b2" stroke-width="21" stroke-linecap="round" stroke-dasharray="25.27 464.96" stroke-dashoffset="-341.72" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#cbd5e1" stroke-width="21" stroke-linecap="round" stroke-dasharray="43.97 464.96" stroke-dashoffset="-393.99" transform="rotate(-90 148.0 294.0)"/>
+<g clip-path="url(#dl_dn_d0)">
+  <g class="odo-2" style="--step:-160.48px; animation-delay:0ms">
+    <text x="137.46" y="300.00" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">5</text>
+    <text x="137.46" y="340.12" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">6</text>
+    <text x="137.46" y="380.24" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">7</text>
+    <text x="137.46" y="420.36" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">8</text>
+    <text x="137.46" y="460.48" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">5</text>
   </g>
-  <line x1="46" y1="456" x2="532" y2="456" stroke="#e2e8f0" stroke-width="0.7" opacity="0.55"/>
-  <g>
-    <circle cx="50" cy="470" r="7.5" fill="#f05138" opacity="0.18"/>
-    <circle cx="50" cy="470" r="4" fill="#f05138"/>
-    <text x="65" y="474" font-size="13" font-weight="600" fill="#0f172a">Swift</text>
-    <rect x="172.0" y="466" width="224.0" height="8" rx="4" fill="#e8eef7"/>
-    <rect x="172.0" y="466" width="13.60" height="8" rx="4" fill="url(#l_bar8)"/>
-    <text x="454" y="474" text-anchor="end" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">1.9%</text>
-    <text x="532" y="473.5" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">3 repos</text>
+</g>
+<g clip-path="url(#dl_dn_d1)">
+  <g class="odo-2" style="--step:-160.48px; animation-delay:90ms">
+    <text x="158.54" y="300.00" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">3</text>
+    <text x="158.54" y="340.12" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">4</text>
+    <text x="158.54" y="380.24" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">5</text>
+    <text x="158.54" y="420.36" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">6</text>
+    <text x="158.54" y="460.48" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">3</text>
   </g>
-  <rect x="564" y="192" width="288" height="156" rx="16" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="582" y="216" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#64748b">VISIBILITY &amp; MOMENTUM</text>
-  <line x1="582" y1="226" x2="834" y2="226" stroke="#e2e8f0" stroke-width="1"/>
-  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="#e8eef7" stroke-width="9.5"/>
-  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="url(#l_privGrad)" stroke-width="9.5" stroke-linecap="round" stroke-dasharray="202.24 238.76" stroke-dashoffset="-7.00" transform="rotate(-90 626.0 282.0)"/>
-  <circle cx="626.0" cy="282.0" r="38.0" fill="none" stroke="url(#l_pubGrad)" stroke-width="9.5" stroke-linecap="round" stroke-dasharray="8.52 238.76" stroke-dashoffset="-223.24" transform="rotate(-90 626.0 282.0)"/>
-  <text x="626.0" y="284.0" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#0f172a">91%</text>
-  <text x="626.0" y="297.0" text-anchor="middle" class="mono" font-size="8" font-weight="600" letter-spacing="0.08em" fill="#64748b">PRIVATE</text>
-  <circle cx="690" cy="252" r="4" fill="#7c3aed"/>
-  <text x="700" y="256" font-size="11.5" font-weight="500" fill="#334155">Private</text>
-  <text x="834" y="256" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0f172a">48</text>
-  <circle cx="690" cy="274" r="4" fill="#06b6d4"/>
-  <text x="700" y="278" font-size="11.5" font-weight="500" fill="#334155">Public</text>
-  <text x="834" y="278" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0f172a">5</text>
-  <line x1="686" y1="291" x2="834" y2="291" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="686" y="308" class="mono" font-size="9.5" fill="#64748b">90-DAY ACTIVITY</text>
-  <text x="834" y="308" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#10b981">75%</text>
-  <rect x="686" y="316" width="148" height="6" rx="3" fill="#e8eef7"/>
-  <rect x="686" y="316" width="111.70" height="6" rx="3" fill="url(#l_velGrad)"/>
-  <text x="686" y="335" font-size="9.5" fill="#94a3b8">40 of 53 repos pushed</text>
-  <rect x="564" y="362" width="288" height="134" rx="16" fill="rgba(255,255,255,0.78)" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="582" y="386" class="mono" font-size="10" font-weight="600" letter-spacing="0.09em" fill="#64748b">ALSO IN THE TOOLKIT</text>
-  <text x="834" y="386" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#94a3b8">+12 MORE</text>
-  <line x1="582" y1="396" x2="834" y2="396" stroke="#e2e8f0" stroke-width="1"/>
-  <rect x="582.0" y="407.0" width="58.2" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="591.5" cy="418.0" r="3" fill="#da5b0b"/>
-  <text x="598.5" y="421.2" font-size="10" font-weight="500" fill="#334155">Jupyter</text>
-  <rect x="645.2" y="407.0" width="34.4" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="654.7" cy="418.0" r="3" fill="#00add8"/>
-  <text x="661.7" y="421.2" font-size="10" font-weight="500" fill="#334155">Go</text>
-  <rect x="684.6" y="407.0" width="47.0" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="694.1" cy="418.0" r="3" fill="#16a34a"/>
-  <text x="701.1" y="421.2" font-size="10" font-weight="500" fill="#334155">Shell</text>
-  <rect x="736.6" y="407.0" width="61.0" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="746.1" cy="418.0" r="3" fill="#6866fb"/>
-  <text x="753.1" y="421.2" font-size="10" font-weight="500" fill="#334155">Obj-C++</text>
-  <rect x="582.0" y="436.0" width="40.0" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="591.5" cy="447.0" r="3" fill="#41b883"/>
-  <text x="598.5" y="450.2" font-size="10" font-weight="500" fill="#334155">Vue</text>
-  <rect x="627.0" y="436.0" width="47.7" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="636.5" cy="447.0" r="3" fill="#c6538c"/>
-  <text x="643.5" y="450.2" font-size="10" font-weight="500" fill="#334155">SCSS</text>
-  <rect x="679.7" y="436.0" width="40.7" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="689.2" cy="447.0" r="3" fill="#4d9a2a"/>
-  <text x="696.2" y="450.2" font-size="10" font-weight="500" fill="#334155">TeX</text>
-  <rect x="725.4" y="436.0" width="53.6" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="734.9" cy="447.0" r="3" fill="#da3434"/>
-  <text x="741.9" y="450.2" font-size="10" font-weight="500" fill="#334155">CMake</text>
-  <rect x="784.0" y="436.0" width="47.7" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="793.5" cy="447.0" r="3" fill="#e38c00"/>
-  <text x="800.5" y="450.2" font-size="10" font-weight="500" fill="#334155">TSQL</text>
-  <rect x="582.0" y="465.0" width="65.2" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="591.5" cy="476.0" r="3" fill="#336790"/>
-  <text x="598.5" y="479.2" font-size="10" font-weight="500" fill="#334155">PLpgSQL</text>
-  <rect x="652.2" y="465.0" width="63.4" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="661.7" cy="476.0" r="3" fill="#65a30d"/>
-  <text x="668.7" y="479.2" font-size="10" font-weight="500" fill="#334155">Makefile</text>
-  <rect x="720.6" y="465.0" width="70.8" height="22.0" rx="11" fill="#f8fafc" stroke="#dce4f0" stroke-width="1"/>
-  <circle cx="730.1" cy="476.0" r="3" fill="#0284c7"/>
-  <text x="737.1" y="479.2" font-size="10" font-weight="500" fill="#334155">Dockerfile</text>
-  <line x1="28" y1="511" x2="852" y2="511" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="28" y="531" font-size="10.5" fill="#94a3b8">Weighted by per-repo share · log-scaled size (1 MB cap) · recency · excludes forks</text>
-  <text x="852" y="531" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">Updated 2026-12-18 UTC</text>
+</g>
+  <text x="148.0" y="317" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#6b7280">CODE REPOS</text>
+  <rect x="46" y="394" width="204" height="24" rx="12" fill="#f0f0ec"/>
+  <text x="148" y="409.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#374151">48 private · 5 public</text>
+  <rect x="286" y="162" width="362" height="270" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="304" y="187" font-size="13" font-weight="700" fill="#111216">Build Momentum</text>
+  <circle cx="486" cy="183" r="3.5" fill="#2563eb"/>
+  <text x="494" y="187" font-size="10" font-weight="500" fill="#6b7280">Cumulative</text>
+  <circle cx="566" cy="183" r="3.5" fill="#d946ef"/>
+  <text x="574" y="187" font-size="10" font-weight="500" fill="#6b7280">Monthly</text>
+  <line x1="318.0" y1="384.0" x2="628.0" y2="384.0" stroke="#ebebea" stroke-width="1"/>
+  <text x="310.0" y="387.5" text-anchor="end" class="mono" font-size="8.5" fill="#9ca3af">0</text>
+  <line x1="318.0" y1="330.7" x2="628.0" y2="330.7" stroke="#ebebea" stroke-width="1"/>
+  <text x="310.0" y="334.2" text-anchor="end" class="mono" font-size="8.5" fill="#9ca3af">20</text>
+  <line x1="318.0" y1="277.3" x2="628.0" y2="277.3" stroke="#ebebea" stroke-width="1"/>
+  <text x="310.0" y="280.8" text-anchor="end" class="mono" font-size="8.5" fill="#9ca3af">40</text>
+  <line x1="318.0" y1="224.0" x2="628.0" y2="224.0" stroke="#ebebea" stroke-width="1"/>
+  <text x="310.0" y="227.5" text-anchor="end" class="mono" font-size="8.5" fill="#9ca3af">60</text>
+  <text x="318.0" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Jan</text>
+  <text x="374.4" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Mar</text>
+  <text x="430.7" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">May</text>
+  <text x="487.1" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Jul</text>
+  <text x="543.5" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Sep</text>
+  <text x="599.8" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Nov</text>
+  <text x="628.0" y="402.0" text-anchor="middle" class="mono" font-size="8.5" fill="#6b7280">Dec</text>
+  <path d="M 318.00,376.00 C 322.70,375.56 336.79,373.78 346.18,373.33 C 355.58,372.89 364.97,373.33 374.36,373.33 C 383.76,369.33 393.15,356.89 402.55,349.33 C 411.94,341.78 421.33,331.56 430.73,328.00 C 440.12,324.44 449.52,328.00 458.91,328.00 C 468.30,327.56 477.70,325.78 487.09,325.33 C 496.48,324.89 505.88,325.33 515.27,325.33 C 524.67,324.89 534.06,324.00 543.45,322.67 C 552.85,321.33 562.24,319.11 571.64,317.33 C 581.03,315.56 590.42,317.33 599.82,312.00 C 609.21,299.56 623.30,254.22 628.00,242.67 L 628.00,384.00 L 318.00,384.00 Z" fill="url(#dl_waveAFill)"/>
+  <path d="M 318.00,384.00 C 322.70,383.38 336.79,380.30 346.18,380.30 C 355.58,380.30 364.97,384.00 374.36,384.00 C 383.76,379.07 393.15,355.63 402.55,350.70 C 411.94,345.77 421.33,348.85 430.73,354.40 C 440.12,359.95 449.52,379.68 458.91,384.00 C 468.30,384.00 477.70,380.30 487.09,380.30 C 496.48,380.30 505.88,384.00 515.27,384.00 C 524.67,383.38 534.06,381.53 543.45,376.60 C 552.85,371.67 562.24,354.40 571.64,354.40 C 581.03,354.40 590.42,376.60 599.82,376.60 C 609.21,361.80 623.30,284.10 628.00,265.60 L 628.00,384.00 L 318.00,384.00 Z" fill="url(#dl_waveBFill)"/>
+  <path d="M 318.00,384.00 C 322.70,383.38 336.79,380.30 346.18,380.30 C 355.58,380.30 364.97,384.00 374.36,384.00 C 383.76,379.07 393.15,355.63 402.55,350.70 C 411.94,345.77 421.33,348.85 430.73,354.40 C 440.12,359.95 449.52,379.68 458.91,384.00 C 468.30,384.00 477.70,380.30 487.09,380.30 C 496.48,380.30 505.88,384.00 515.27,384.00 C 524.67,383.38 534.06,381.53 543.45,376.60 C 552.85,371.67 562.24,354.40 571.64,354.40 C 581.03,354.40 590.42,376.60 599.82,376.60 C 609.21,361.80 623.30,284.10 628.00,265.60" fill="none" stroke="url(#dl_waveB)" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+  <path id="dl_cumLine" d="M 318.00,376.00 C 322.70,375.56 336.79,373.78 346.18,373.33 C 355.58,372.89 364.97,373.33 374.36,373.33 C 383.76,369.33 393.15,356.89 402.55,349.33 C 411.94,341.78 421.33,331.56 430.73,328.00 C 440.12,324.44 449.52,328.00 458.91,328.00 C 468.30,327.56 477.70,325.78 487.09,325.33 C 496.48,324.89 505.88,325.33 515.27,325.33 C 524.67,324.89 534.06,324.00 543.45,322.67 C 552.85,321.33 562.24,319.11 571.64,317.33 C 581.03,315.56 590.42,317.33 599.82,312.00 C 609.21,299.56 623.30,254.22 628.00,242.67" fill="none" stroke="url(#dl_waveA)" stroke-width="2.8" stroke-linecap="round"/>
+  <line x1="628.0" y1="242.7" x2="628.0" y2="384.0" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"/>
+  <circle cx="628.0" cy="242.7" r="4.5" fill="#ffffff" stroke="#06b6d4" stroke-width="2.5"/>
+  <circle r="7.5" fill="#06b6d4" opacity="0.28">    <animateMotion dur="7.5s" repeatCount="indefinite" path="M 318.00,376.00 C 322.70,375.56 336.79,373.78 346.18,373.33 C 355.58,372.89 364.97,373.33 374.36,373.33 C 383.76,369.33 393.15,356.89 402.55,349.33 C 411.94,341.78 421.33,331.56 430.73,328.00 C 440.12,324.44 449.52,328.00 458.91,328.00 C 468.30,327.56 477.70,325.78 487.09,325.33 C 496.48,324.89 505.88,325.33 515.27,325.33 C 524.67,324.89 534.06,324.00 543.45,322.67 C 552.85,321.33 562.24,319.11 571.64,317.33 C 581.03,315.56 590.42,317.33 599.82,312.00 C 609.21,299.56 623.30,254.22 628.00,242.67"/>  </circle>
+  <circle r="3.5" fill="#06b6d4" stroke="#ffffff" stroke-width="1.5">    <animateMotion dur="7.5s" repeatCount="indefinite" path="M 318.00,376.00 C 322.70,375.56 336.79,373.78 346.18,373.33 C 355.58,372.89 364.97,373.33 374.36,373.33 C 383.76,369.33 393.15,356.89 402.55,349.33 C 411.94,341.78 421.33,331.56 430.73,328.00 C 440.12,324.44 449.52,328.00 458.91,328.00 C 468.30,327.56 477.70,325.78 487.09,325.33 C 496.48,324.89 505.88,325.33 515.27,325.33 C 524.67,324.89 534.06,324.00 543.45,322.67 C 552.85,321.33 562.24,319.11 571.64,317.33 C 581.03,315.56 590.42,317.33 599.82,312.00 C 609.21,299.56 623.30,254.22 628.00,242.67"/>  </circle>
+  <rect x="456.0" y="228.0" width="156.0" height="44.0" rx="10" fill="#111216" stroke="#111216" stroke-width="1"/>
+  <text x="467.0" y="245.0" class="mono" font-size="9" font-weight="600" fill="#94a3b8">Dec 2026</text>
+  <text x="467.0" y="261.0" class="mono" font-size="11.5" font-weight="700" fill="#ffffff">53 total · +32 act</text>
+  <rect x="662" y="162" width="214" height="166" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="678" y="185" font-size="12.5" font-weight="700" fill="#111216">Skill Radar</text>
+  <circle cx="792" cy="181" r="3" fill="#6366f1"/>
+  <text x="798" y="184.5" font-size="8.5" fill="#6b7280">All</text>
+  <circle cx="826" cy="181" r="3" fill="#f59e0b"/>
+  <text x="832" y="184.5" font-size="8.5" fill="#6b7280">90d</text>
+  <polygon points="769.0,244.8 783.4,255.3 777.9,272.3 760.1,272.3 754.6,255.3" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <polygon points="769.0,229.6 797.9,250.6 786.8,284.6 751.2,284.6 740.1,250.6" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <polygon points="769.0,214.0 812.7,245.8 796.0,297.2 742.0,297.2 725.3,245.8" fill="none" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="769.0" y1="260.0" x2="769.0" y2="214.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="769.0" y1="260.0" x2="812.7" y2="245.8" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="769.0" y1="260.0" x2="796.0" y2="297.2" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="769.0" y1="260.0" x2="742.0" y2="297.2" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="769.0" y1="260.0" x2="725.3" y2="245.8" stroke="#e5e7eb" stroke-width="1"/>
+  <polygon points="769.0,215.6 812.7,245.8 786.6,284.2 757.6,275.7 748.4,253.3" fill="#6366f1" fill-opacity="0.22" stroke="#6366f1" stroke-width="1.6"/>
+  <polygon points="769.0,221.2 806.5,247.8 783.5,280.0 758.3,274.7 749.4,253.6" fill="#f59e0b" fill-opacity="0.24" stroke="#f59e0b" stroke-width="1.8"/>
+  <circle cx="769.0" cy="221.2" r="2.8" fill="#f59e0b"/>
+  <circle cx="806.5" cy="247.8" r="2.8" fill="#f59e0b"/>
+  <circle cx="783.5" cy="280.0" r="2.8" fill="#f59e0b"/>
+  <circle cx="758.3" cy="274.7" r="2.8" fill="#f59e0b"/>
+  <circle cx="749.4" cy="253.6" r="2.8" fill="#f59e0b"/>
+  <text x="769.0" y="204.0" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">Web</text>
+  <text x="822.1" y="244.8" text-anchor="start" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">UI</text>
+  <text x="800.3" y="310.7" text-anchor="start" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">Script</text>
+  <text x="737.7" y="310.7" text-anchor="end" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">Systems</text>
+  <text x="715.9" y="244.8" text-anchor="end" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">Tooling</text>
+  <rect x="662" y="340" width="214" height="92" rx="16" fill="#f4ff2e"/>
+  <text x="678" y="361" class="mono" font-size="9" font-weight="700" letter-spacing="0.08em" fill="#111216" opacity="0.72">PRIVATE WORK SHARE</text>
+<g clip-path="url(#dl_yl_d0)">
+  <g class="odo-4" style="--step:-160.48px; animation-delay:0ms">
+    <text x="688.54" y="405.00" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">9</text>
+    <text x="688.54" y="445.12" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">0</text>
+    <text x="688.54" y="485.24" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">1</text>
+    <text x="688.54" y="525.36" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">2</text>
+    <text x="688.54" y="565.48" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">9</text>
+  </g>
+</g>
+<g clip-path="url(#dl_yl_d1)">
+  <g class="odo-4" style="--step:-160.48px; animation-delay:90ms">
+    <text x="709.62" y="405.00" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">1</text>
+    <text x="709.62" y="445.12" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">2</text>
+    <text x="709.62" y="485.24" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">3</text>
+    <text x="709.62" y="525.36" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">4</text>
+    <text x="709.62" y="565.48" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">1</text>
+  </g>
+</g>
+<text x="733.42" y="405.00" text-anchor="middle" class="mono" font-size="34" font-weight="800" fill="#111216">%</text>
+  <text x="678" y="421" class="mono" font-size="9.5" font-weight="700" fill="#111216" opacity="0.78">48 of 53 repos private</text>
+  <circle cx="848" cy="396" r="14" fill="none" stroke="#111216" stroke-width="1.6"/>
+  <circle cx="848" cy="396" r="5" fill="#111216"/>
+  <rect x="24" y="446" width="474" height="268" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="42" y="471" font-size="13" font-weight="700" fill="#111216">Core Languages</text>
+  <text x="480" y="471" text-anchor="end" class="mono" font-size="9" font-weight="600" fill="#6b7280">WEIGHTED SHARE · REPOS</text>
+  <text x="42" y="500.0" font-size="12" font-weight="600" fill="#111216">TypeScript</text>
+  <rect x="136.0" y="486.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="486.0" width="248.0" height="20" rx="10" fill="#2563eb"/>
+  <circle cx="146.0" cy="496.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="499.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">TS</text>
+  <text x="444" y="500.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">31.0%</text>
+  <text x="480" y="499.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">24r</text>
+  <text x="42" y="527.0" font-size="12" font-weight="600" fill="#111216">JavaScript</text>
+  <rect x="136.0" y="513.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="513.0" width="156.1" height="20" rx="10" fill="#eab308"/>
+  <circle cx="146.0" cy="523.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="526.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#0b0c10">JS</text>
+  <text x="444" y="527.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">19.5%</text>
+  <text x="480" y="526.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">39r</text>
+  <text x="42" y="554.0" font-size="12" font-weight="600" fill="#111216">CSS</text>
+  <rect x="136.0" y="540.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="540.0" width="111.2" height="20" rx="10" fill="#a855f7"/>
+  <circle cx="146.0" cy="550.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="553.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">CS</text>
+  <text x="444" y="554.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">13.9%</text>
+  <text x="480" y="553.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">41r</text>
+  <text x="42" y="581.0" font-size="12" font-weight="600" fill="#111216">HTML</text>
+  <rect x="136.0" y="567.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="567.0" width="101.5" height="20" rx="10" fill="#f94f15"/>
+  <circle cx="146.0" cy="577.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="580.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">HT</text>
+  <text x="444" y="581.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">12.7%</text>
+  <text x="480" y="580.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">37r</text>
+  <text x="42" y="608.0" font-size="12" font-weight="600" fill="#111216">Python</text>
+  <rect x="136.0" y="594.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="594.0" width="66.7" height="20" rx="10" fill="#0891b2"/>
+  <circle cx="146.0" cy="604.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="607.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">PY</text>
+  <text x="444" y="608.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">8.3%</text>
+  <text x="480" y="607.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">18r</text>
+  <text x="42" y="635.0" font-size="12" font-weight="600" fill="#111216">C++</text>
+  <rect x="136.0" y="621.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="621.0" width="34.6" height="20" rx="10" fill="#e11d48"/>
+  <circle cx="146.0" cy="631.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="634.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">C+</text>
+  <text x="444" y="635.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">4.3%</text>
+  <text x="480" y="634.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">4r</text>
+  <text x="42" y="662.0" font-size="12" font-weight="600" fill="#111216">Rust</text>
+  <rect x="136.0" y="648.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="648.0" width="28.0" height="20" rx="10" fill="#ea580c"/>
+  <circle cx="146.0" cy="658.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="661.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">RS</text>
+  <text x="444" y="662.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">3.1%</text>
+  <text x="480" y="661.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">2r</text>
+  <text x="42" y="689.0" font-size="12" font-weight="600" fill="#111216">C</text>
+  <rect x="136.0" y="675.0" width="248.0" height="20" rx="10" fill="#f0f0ec"/>
+  <rect x="136.0" y="675.0" width="28.0" height="20" rx="10" fill="#64748b"/>
+  <circle cx="146.0" cy="685.0" r="7.5" fill="rgba(0,0,0,0.16)"/>
+  <text x="146.0" y="688.0" text-anchor="middle" class="mono" font-size="7.5" font-weight="800" fill="#ffffff">C</text>
+  <text x="444" y="689.0" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#111216">2.9%</text>
+  <text x="480" y="688.5" text-anchor="end" class="mono" font-size="10" fill="#6b7280">3r</text>
+  <rect x="512" y="446" width="364" height="170" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="530" y="471" font-size="13" font-weight="700" fill="#111216">History</text>
+  <text x="860" y="471" text-anchor="end" class="mono" font-size="9" font-weight="600" fill="#6b7280">12-MONTH LANGUAGE CAPSULES</text>
+  <line x1="530" y1="557.6" x2="860" y2="557.6" stroke="#ebebea" stroke-width="0.8"/>
+  <line x1="530" y1="527.3" x2="860" y2="527.3" stroke="#ebebea" stroke-width="0.8"/>
+  <line x1="530" y1="496.0" x2="860" y2="496.0" stroke="#ebebea" stroke-width="0.8"/>
+  <text x="538.0" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">J</text>
+  <rect x="533.5" y="586.0" width="9" height="2" rx="1" fill="#9ca3af" opacity="0.45"/>
+  <text x="566.4" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">F</text>
+  <g class="cap-col" style="animation-delay:-0.35s">
+    <rect x="561.9" y="571.7" width="9" height="16.3" rx="4.5" fill="#e11d48"/>
+  </g>
+  <text x="594.8" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">M</text>
+  <rect x="590.3" y="586.0" width="9" height="2" rx="1" fill="#9ca3af" opacity="0.45"/>
+  <text x="623.2" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">A</text>
+  <g class="cap-col" style="animation-delay:-1.05s">
+    <rect x="618.7" y="565.1" width="9" height="22.9" rx="4.5" fill="#2563eb"/>
+    <rect x="618.7" y="553.4" width="9" height="9.2" rx="4.5" fill="#eab308"/>
+    <rect x="618.7" y="544.4" width="9" height="6.5" rx="4.5" fill="#f94f15"/>
+    <rect x="618.7" y="535.4" width="9" height="6.5" rx="4.5" fill="#0891b2"/>
+  </g>
+  <text x="651.6" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">M</text>
+  <g class="cap-col" style="animation-delay:-1.40s">
+    <rect x="647.1" y="574.5" width="9" height="13.5" rx="4.5" fill="#f94f15"/>
+    <rect x="647.1" y="563.0" width="9" height="9.0" rx="4.5" fill="#2563eb"/>
+    <rect x="647.1" y="554.0" width="9" height="6.5" rx="4.5" fill="#eab308"/>
+    <rect x="647.1" y="545.0" width="9" height="6.5" rx="4.5" fill="#e11d48"/>
+    <rect x="647.1" y="536.0" width="9" height="6.5" rx="4.5" fill="#ea580c"/>
+  </g>
+  <text x="680.0" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">J</text>
+  <rect x="675.5" y="586.0" width="9" height="2" rx="1" fill="#9ca3af" opacity="0.45"/>
+  <text x="708.4" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">J</text>
+  <g class="cap-col" style="animation-delay:-2.10s">
+    <rect x="703.9" y="571.7" width="9" height="16.3" rx="4.5" fill="#0891b2"/>
+  </g>
+  <text x="736.8" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">A</text>
+  <rect x="732.3" y="586.0" width="9" height="2" rx="1" fill="#9ca3af" opacity="0.45"/>
+  <text x="765.2" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">S</text>
+  <g class="cap-col" style="animation-delay:-2.80s">
+    <rect x="760.7" y="577.8" width="9" height="10.2" rx="4.5" fill="#eab308"/>
+    <rect x="760.7" y="565.0" width="9" height="10.2" rx="4.5" fill="#e11d48"/>
+  </g>
+  <text x="793.6" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">O</text>
+  <g class="cap-col" style="animation-delay:-3.15s">
+    <rect x="789.1" y="568.8" width="9" height="19.2" rx="4.5" fill="#2563eb"/>
+    <rect x="789.1" y="556.6" width="9" height="9.6" rx="4.5" fill="#eab308"/>
+    <rect x="789.1" y="547.6" width="9" height="6.5" rx="4.5" fill="#0891b2"/>
+    <rect x="789.1" y="538.6" width="9" height="6.5" rx="4.5" fill="#ea580c"/>
+  </g>
+  <text x="822.0" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">N</text>
+  <g class="cap-col" style="animation-delay:-3.50s">
+    <rect x="817.5" y="577.8" width="9" height="10.2" rx="4.5" fill="#2563eb"/>
+    <rect x="817.5" y="565.0" width="9" height="10.2" rx="4.5" fill="#f94f15"/>
+  </g>
+  <text x="850.4" y="604" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6b7280">D</text>
+  <g class="cap-col" style="animation-delay:-3.85s">
+    <rect x="845.9" y="558.7" width="9" height="29.3" rx="4.5" fill="#2563eb"/>
+    <rect x="845.9" y="532.8" width="9" height="23.4" rx="4.5" fill="#eab308"/>
+    <rect x="845.9" y="512.7" width="9" height="17.6" rx="4.5" fill="#f94f15"/>
+    <rect x="845.9" y="501.4" width="9" height="8.8" rx="4.5" fill="#a855f7"/>
+    <rect x="845.9" y="492.4" width="9" height="6.5" rx="4.5" fill="#64748b"/>
+  </g>
+  <rect x="512" y="628" width="364" height="86" rx="16" fill="#ffffff" stroke="#e5e5e0" stroke-width="1"/>
+  <text x="528" y="647" class="mono" font-size="9" font-weight="700" letter-spacing="0.08em" fill="#6b7280">ALSO IN THE TOOLKIT</text>
+  <text x="860" y="647" text-anchor="end" class="mono" font-size="9" font-weight="600" fill="#9ca3af">+13 MORE</text>
+  <rect x="528.0" y="656.0" width="43.7" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="537.5" cy="666.5" r="3" fill="#ea580c"/>
+  <text x="544.5" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Swift</text>
+  <rect x="576.7" y="656.0" width="56.7" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="586.2" cy="666.5" r="3" fill="#f97316"/>
+  <text x="593.2" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Jupyter</text>
+  <rect x="638.4" y="656.0" width="33.2" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="647.9" cy="666.5" r="3" fill="#06b6d4"/>
+  <text x="654.9" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Go</text>
+  <rect x="676.6" y="656.0" width="45.7" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="686.1" cy="666.5" r="3" fill="#16a34a"/>
+  <text x="693.1" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Shell</text>
+  <rect x="727.3" y="656.0" width="59.4" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="736.8" cy="666.5" r="3" fill="#818cf8"/>
+  <text x="743.8" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Obj-C++</text>
+  <rect x="791.7" y="656.0" width="38.7" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="801.2" cy="666.5" r="3" fill="#34d399"/>
+  <text x="808.2" y="669.8" font-size="9.8" font-weight="500" fill="#374151">Vue</text>
+  <rect x="528.0" y="683.0" width="46.3" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="537.5" cy="693.5" r="3" fill="#ec4899"/>
+  <text x="544.5" y="696.8" font-size="9.8" font-weight="500" fill="#374151">SCSS</text>
+  <rect x="579.3" y="683.0" width="39.4" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="588.8" cy="693.5" r="3" fill="#84cc16"/>
+  <text x="595.8" y="696.8" font-size="9.8" font-weight="500" fill="#374151">TeX</text>
+  <rect x="623.7" y="683.0" width="52.2" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="633.2" cy="693.5" r="3" fill="#ef4444"/>
+  <text x="640.2" y="696.8" font-size="9.8" font-weight="500" fill="#374151">CMake</text>
+  <rect x="680.9" y="683.0" width="46.3" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="690.4" cy="693.5" r="3" fill="#f59e0b"/>
+  <text x="697.4" y="696.8" font-size="9.8" font-weight="500" fill="#374151">TSQL</text>
+  <rect x="732.2" y="683.0" width="63.5" height="21.0" rx="10.5" fill="#f7f7f5" stroke="#e2e2dc" stroke-width="1"/>
+  <circle cx="741.7" cy="693.5" r="3" fill="#38bdf8"/>
+  <text x="748.7" y="696.8" font-size="9.8" font-weight="500" fill="#374151">PLpgSQL</text>
+  <rect x="800.7" y="683.0" width="32.5" height="21.0" rx="10.5" fill="#f0f0ec" stroke="#e2e2dc" stroke-width="1"/>
+  <text x="816.9" y="697.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6b7280">+2</text>
+  <text x="26" y="741" class="mono" font-size="9.5" fill="#9ca3af">Outlier-resistant · per-repo normalized · 1 MB log cap · recency weighted · excludes forks</text>
+  <text x="874" y="741" text-anchor="end" class="mono" font-size="9.5" fill="#6b7280">Updated 2026-12-18 UTC</text>
 </g>
 </svg>

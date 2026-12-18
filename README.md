@@ -1,13 +1,19 @@
-<h1 align="center">hey, i'm alya 👋</h1>
+<!-- HEADER:START -->
 
-<p align="center">Small tools. Interactive interfaces. Ideas turned into code.</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
+    <img alt="hey, i'm alya — Small tools. Interactive interfaces. Ideas turned into code." src="assets/header-dark.svg" />
+  </picture>
+</p>
+
+<!-- HEADER:END -->
 
 <p align="center">
   <a href="https://github.com/alyasewar?tab=repositories">explore my projects ↗</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=alyasewar&amp;label=Profile+views&amp;color=a78bfa&amp;style=flat-square" alt="Profile views" />
+  &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=alyasewar&amp;label=Profile+views&amp;color=a78bfa&amp;style=flat-square" alt="Profile views" align="absmiddle" />
 </p>
 
 ---
