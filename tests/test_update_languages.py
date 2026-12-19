@@ -69,11 +69,37 @@ class UpdateLanguagesTests(unittest.TestCase):
                 ET.fromstring(svg)
                 self.assertNotIn(secret_name, svg)
 
+        def fake_public_api(path, _token):
+            if path.startswith('/user/repos'):
+                # A misbehaving API that returns a private repo must still not leak it.
+                return [r for r in repos] if 'page=1' in path else []
+            if '/commits' in path:
+                return [{'commit': {'author': {'date': '2026-12-10T22:15:00Z'}}}] * 30
+            return {}
+
+        shipped, hours = ul.poster.collect_public_extras('alyasewar', 'dummy', fake_public_api, now=self.now)
+        self.assertEqual([n for _, n in shipped], ['public-tool'])
+        svg = ul.poster.render_poster(stats, shipped, hours)
+        ET.fromstring(svg)
+        self.assertNotIn(secret_name, svg)
+        self.assertIn('public-tool', svg)
+        self.assertIn('20:00 &#8212; 01:00 UTC', svg)  # window centred on the 22:00 peak
+
     def test_empty_stats_render_valid_xml(self):
         stats = ul.compute_stats([], now=self.now)
         for theme in ('dark', 'light'):
             ET.fromstring(ul.render(stats, theme=theme))
             ET.fromstring(ul.render_header(stats, theme=theme))
+        ET.fromstring(ul.poster.render_poster(stats))
+
+    def test_poster_months_follow_calendar_year(self):
+        records = [({'private': True, 'archived': False, 'created_at': '2026-03-05T00:00:00Z',
+                     'pushed_at': '2026-12-15T00:00:00Z'}, {'TypeScript': 5000})]
+        stats = ul.compute_stats(records, now=self.now)
+        months = ul.poster.year_months(stats, 2026)
+        self.assertEqual(len(months), 12)
+        self.assertEqual(months[2], 1)   # created in March
+        self.assertEqual(months[11], 1)  # pushed in December
 
 
 if __name__ == '__main__':
