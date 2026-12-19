@@ -37,13 +37,14 @@ Refreshed daily across all accessible owned public and private repositories (for
 
 <!-- LANGUAGES:END -->
 
-### A few things I've built
+<p align="center">
+  <img src="assets/built-heading.svg" width="100%" alt="a few things I've built" />
+  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/built-obs.svg" width="100%" alt="OBS Input Visualizer: live controller, keyboard and mouse overlays for OBS on macOS. C++." /></a>
+  <a href="https://github.com/alyasewar/etsy-image-downloader"><img src="assets/built-etsy.svg" width="100%" alt="Etsy Image Puller: preview, select, and download listing images as a ZIP. Python." /></a>
+  <a href="https://github.com/alyasewar/pm-website"><img src="assets/built-pm.svg" width="100%" alt="PM Website: a project website demo, archived. HTML, CSS, JavaScript." /></a>
+</p>
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| 🎮 [OBS Input Visualizer](https://github.com/alyasewar/obs-gamepad-view) | Live controller, keyboard, and mouse overlays for OBS on macOS. | C++ |
-| 🖼️ [Etsy Image Puller](https://github.com/alyasewar/etsy-image-downloader) | Preview, select, and download listing images as a ZIP. | Python |
-| 🌐 [PM Website](https://github.com/alyasewar/pm-website) | A project website demo. Archived, with a [live preview](https://alyasewar.github.io/pm-website/). | HTML · CSS · JavaScript |
+<p align="center"><sub><a href="https://alyasewar.github.io/pm-website/">pm website live preview ↗</a></sub></p>
 
 ---
 
