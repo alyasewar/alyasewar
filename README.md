@@ -1,11 +1,7 @@
 <!-- HEADER:START -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img alt="hey, i'm alya — Small tools. Interactive interfaces. Ideas turned into code." src="assets/header-dark.svg" />
-  </picture>
+  <img alt="alya. small tools, interactive interfaces, ideas turned into code." src="assets/poster.svg" width="100%" />
 </p>
 
 <!-- HEADER:END -->

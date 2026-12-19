@@ -1,6 +1,7 @@
 """Compute outlier-resistant public+private language telemetry and render animated dark/light SVGs.
 
 Generates:
+  - assets/poster.svg   (paper-poster README header, see scripts/poster.py)
   - assets/header-dark.svg & assets/header-light.svg   (Swiss radial color-beam animated hero banner)
   - assets/languages-dark.svg & assets/languages-light.svg (+ assets/languages.svg fallback)
     (Studio analytics dashboard with rolling odometer counters, segmented capsule donut,
@@ -28,6 +29,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import poster  # noqa: E402
 
 HEADER_START = '<!-- HEADER:START -->'
 HEADER_END = '<!-- HEADER:END -->'
@@ -1335,11 +1339,7 @@ def build_header_section() -> str:
     return (
         '\n\n'
         '<p align="center">\n'
-        '  <picture>\n'
-        '    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />\n'
-        '    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />\n'
-        '    <img alt="hey, i\'m alya — Small tools. Interactive interfaces. Ideas turned into code." src="assets/header-dark.svg" />\n'
-        '  </picture>\n'
+        '  <img alt="alya. small tools, interactive interfaces, ideas turned into code." src="assets/poster.svg" width="100%" />\n'
         '</p>\n\n'
     )
 
@@ -1376,6 +1376,11 @@ def main() -> None:
         raise ValueError('Missing token')
     owner = os.environ.get('PROFILE_OWNER', 'alyasewar')
     stats = collect(owner, token)
+    try:
+        shipped, hours = poster.collect_public_extras(owner, token, request)
+    except Exception:
+        # Public-only extras are optional; the poster falls back to placeholders.
+        shipped, hours = [], None
 
     readme_path = Path('README.md')
     readme = readme_path.read_text()
@@ -1395,6 +1400,7 @@ def main() -> None:
     (assets_dir / 'languages-dark.svg').write_text(dash_dark)
     (assets_dir / 'languages-light.svg').write_text(dash_light)
     (assets_dir / 'languages.svg').write_text(dash_dark)
+    (assets_dir / 'poster.svg').write_text(poster.render_poster(stats, shipped, hours))
 
     readme_path.write_text(updated)
 
