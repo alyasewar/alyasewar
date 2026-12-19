@@ -285,6 +285,8 @@ def compute_stats(
         for language, size in languages.items():
             if not isinstance(size, int) or size < 0:
                 raise ValueError('Invalid language data')
+            if language in ('HTML', 'CSS', 'SCSS', 'Sass', 'Less'):
+                continue
             if size > 0:
                 clean_langs[language] = size
 
