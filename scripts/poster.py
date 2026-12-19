@@ -247,7 +247,7 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
     b.append('<g clip-path="url(#bar-clip)">')
     for i, (_name, p, ink) in enumerate(segs):
         w = bar_w * p / 100
-        b.append(f'<rect class="sg" style="animation-delay:{i * 65}ms,{1200 + i * 260}ms" '
+        b.append(f'<rect class="sg" style="animation-delay:{i * 260}ms" '
                  f'x="{x0 + bar_w * acc / 100:.1f}" y="{y}" width="{max(w - 1.4, .6):.1f}" height="{h}" '
                  f'fill="{ink}" fill-opacity=".92"/>')
         acc += p
@@ -274,7 +274,7 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
         mx, mw = cx + 148, 84
         fw = max(4.0, mw * (l.percent / max_pct))
         b.append(f'<rect x="{mx:.1f}" y="{cy - 7}" width="{mw}" height="4" rx="2" fill="#262624" fill-opacity=".11"/>')
-        b.append(f'<rect class="mb" style="animation-delay:{i * 75}ms,{1400 + delay}ms" x="{mx:.1f}" y="{cy - 7}" width="{fw:.1f}" height="4" rx="2" fill="{ink}" fill-opacity=".88"/>')
+        b.append(f'<rect class="mb" style="animation-delay:{delay}ms" x="{mx:.1f}" y="{cy - 7}" width="{fw:.1f}" height="4" rx="2" fill="{ink}" fill-opacity=".88"/>')
         b.append(t(f'{cx + col_w - 50:.1f}', cy, f'{l.percent:.1f}%', 14.5, 600, .92, 'text-anchor="end"'))
         b.append(t(f'{cx + col_w:.1f}', cy, f'{l.repo_count}r', 11.5, 400, .55, 'text-anchor="end"'))
         b.append(f'<line x1="{cx:.1f}" y1="{cy + 12}" x2="{cx + col_w:.1f}" y2="{cy + 12}" '
@@ -287,20 +287,17 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
     b.append(t(x1, 341, 'weighted per repo, not by bytes', 12.5, 400, .55, 'text-anchor="end"'))
 
     style = (
-        '.sg{transform-box:fill-box;transform-origin:left;animation:sg .7s cubic-bezier(.2,.7,.2,1) both,br 5.2s ease-in-out infinite}'
-        '.mb{transform-box:fill-box;transform-origin:left;animation:sg .65s cubic-bezier(.2,.7,.2,1) both,mbp 4.8s ease-in-out infinite}'
-        '.rw{animation:rf .45s ease-out both}'
+        '.sg{transform-box:fill-box;transform-origin:left;animation:br 5.2s ease-in-out infinite}'
+        '.mb{transform-box:fill-box;transform-origin:left;animation:mbp 4.8s ease-in-out infinite}'
         '.sw{transform-box:fill-box;transform-origin:center;animation:swp 4.8s ease-in-out infinite}'
         '.shn{animation:shn 5.5s cubic-bezier(.4,0,.2,1) infinite}'
         '.live-ring{transform-box:fill-box;transform-origin:center;animation:lr 2.6s ease-out infinite}'
-        '@keyframes sg{from{transform:scaleX(0)}}'
-        '@keyframes rf{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}'
-        '@keyframes br{0%,100%{fill-opacity:.92}50%{fill-opacity:.72}}'
-        '@keyframes mbp{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.92)}}'
-        '@keyframes swp{0%,100%{transform:scale(1)}40%{transform:scale(1.18)}60%{transform:scale(1)}}'
+        '@keyframes br{0%,100%{fill-opacity:.94}50%{fill-opacity:.72}}'
+        '@keyframes mbp{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.88)}}'
+        '@keyframes swp{0%,100%{transform:scale(1)}40%{transform:scale(1.22)}60%{transform:scale(1)}}'
         '@keyframes shn{0%{transform:translateX(0)}65%,100%{transform:translateX(920px)}}'
         '@keyframes lr{0%{transform:scale(1);fill-opacity:.45}80%,100%{transform:scale(2.5);fill-opacity:0}}'
-        '@media (prefers-reduced-motion:reduce){.sg,.mb,.rw,.sw,.shn,.live-ring{animation:none}}'
+        '@media (prefers-reduced-motion:reduce){.sg,.mb,.sw,.shn,.live-ring{animation:none}}'
     )
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}" '
             f'role="img" aria-label="Languages I build with, across public and private repositories">'
