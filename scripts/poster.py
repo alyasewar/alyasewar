@@ -184,14 +184,14 @@ def render_poster(stats, shipped=(), hours=None, template: Path = TEMPLATE) -> s
 
 # ------------------------------------------------------- languages sheet ----
 SHEET = Path(__file__).resolve().parent.parent / 'assets' / 'languages-paper.jpg'
-SW, SH = 800, 520
+SW, SH = 800, 356
 # Muted print inks, picked from the project cards (charcoal, terracotta, sage, sand).
 SHEET_INKS = ('#2b2b29', '#cf7f62', '#93ab8f', '#c8b48f', '#7f97a3', '#5b4a3f', '#a9542f', '#9a9a94')
 OTHER_INK = '#d8d4cb'
 
 
 def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
-    """'Languages I build with' as a printed paper sheet that matches the poster and cards."""
+    """'Languages I build with' as a compact, gently animated printed paper sheet."""
     langs = list(stats.languages)[:top]
     other = max(0.0, 100.0 - sum(l.percent for l in langs))
     pct = {l.name: l.percent for l in stats.languages}
@@ -207,60 +207,101 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
     }.get(groups[0][1] if groups else '', 'A bit of everything.')
     lead = groups[0][1].split(' in ')[0].lower() if groups else 'one area'
     rest = ' and '.join(g[1].replace('&amp;', '/').replace(' / ', '/').lower() for g in groups[1:]) or 'everything else'
-    sub = (f'{lead_share:.0f}% of the code is {lead}. The rest is', f'{rest}. Weighted per repo, not by bytes.')
+    sub = f'{lead_share:.0f}% {lead} &#183; the rest is {rest}.'
 
     def t(x, y, s, size, w=400, op=.95, extra=''):
         return (f'<text x="{x}" y="{y}" font-family="{SANS}" font-size="{size}" font-weight="{w}" '
                 f'fill="{INK}" fill-opacity="{op}" {extra}>{s}</text>')
 
-    b = []
+    x0, x1 = 44, 756
+    bar_w = x1 - x0
+    b = [
+        '<defs>'
+        '<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">'
+        '<stop offset="0%" stop-color="#fffdf8" stop-opacity="0"/>'
+        '<stop offset="50%" stop-color="#fffdf8" stop-opacity=".46"/>'
+        '<stop offset="100%" stop-color="#fffdf8" stop-opacity="0"/>'
+        '</linearGradient>'
+        f'<clipPath id="bar-clip"><rect x="{x0}" y="124" width="{bar_w}" height="24" rx="4"/></clipPath>'
+        '</defs>'
+    ]
     if img:
         b.append(f'<image href="data:image/jpeg;base64,{img}" width="{SW}" height="{SH}" preserveAspectRatio="none"/>')
     else:
         b.append(f'<rect width="{SW}" height="{SH}" fill="#efede8"/>')
 
-    x0, x1 = 56, 744
-    b.append(t(x0, 66, f'languages &#8212; {total_langs} used across {stats.repos_with_code} repos', 14, 400, .8))
-    b.append(t(x0, 118, headline, 44, 700, .93, 'letter-spacing="-1.4"'))
-    b.append(t(x0, 148, sub[0], 15.5, 400, .78))
-    b.append(t(x0, 168, sub[1], 15.5, 400, .78))
+    # Compact header row + awake live sync dot
+    b.append(t(x0, 40, f'languages &#8212; {total_langs} used across {stats.repos_with_code} repos', 12.5, 500, .68))
+    b.append('<circle class="live-ring" cx="634" cy="35.5" r="4" fill="#4f8a5b" fill-opacity=".35"/>')
+    b.append('<circle class="live-dot" cx="634" cy="35.5" r="3" fill="#4f8a5b"/>')
+    b.append(t(x1, 40, f'updated {stats.updated_date}', 12.5, 400, .64, 'text-anchor="end"'))
 
-    # one printed strip, segments grow in left to right
-    y, h, acc = 196, 30, 0.0
+    b.append(t(x0, 80, headline, 34, 700, .94, 'letter-spacing="-1.1"'))
+    b.append(t(x0, 104, sub, 13.5, 400, .7))
+
+    # Printed proportion strip with staggered grow-in, gentle wave, and sweeping paper sheen
+    y, h, acc = 124, 24, 0.0
     segs = [(l.name, l.percent, SHEET_INKS[i % len(SHEET_INKS)]) for i, l in enumerate(langs)]
     if other >= .05:
         segs.append(('other', other, OTHER_INK))
-    for i, (name, p, ink) in enumerate(segs):
-        w = (x1 - x0) * p / 100
-        b.append(f'<rect class="sg" style="animation-delay:{i * 70}ms" x="{x0 + (x1 - x0) * acc / 100:.1f}" '
-                 f'y="{y}" width="{max(w - 1.5, .5):.1f}" height="{h}" fill="{ink}" fill-opacity=".92"/>')
+    b.append('<g clip-path="url(#bar-clip)">')
+    for i, (_name, p, ink) in enumerate(segs):
+        w = bar_w * p / 100
+        b.append(f'<rect class="sg" style="animation-delay:{i * 65}ms,{1200 + i * 260}ms" '
+                 f'x="{x0 + bar_w * acc / 100:.1f}" y="{y}" width="{max(w - 1.4, .6):.1f}" height="{h}" '
+                 f'fill="{ink}" fill-opacity=".92"/>')
         acc += p
+    b.append(f'<rect class="shn" x="{x0 - 160}" y="{y}" width="160" height="{h}" fill="url(#sheen)"/>')
+    b.append('</g>')
 
-    # ruled two-column index
-    rule = 'stroke="#262624" stroke-opacity=".55" stroke-width=".8"'
-    b.append(f'<line x1="{x0}" y1="262" x2="{x1}" y2="262" {rule}/>')
-    col_w = (x1 - x0 - 40) / 2
+    # Compact two-column animated ledger (4 rows x 2 cols)
+    rule = 'stroke="#262624" stroke-opacity=".45" stroke-width=".8"'
+    b.append(f'<line x1="{x0}" y1="164" x2="{x1}" y2="164" {rule}/>')
+    col_gap = 36
+    col_w = (bar_w - col_gap) / 2
+    max_pct = max((l.percent for l in langs), default=1.0)
     for i, l in enumerate(langs):
         col, row = divmod(i, 4)
-        cx = x0 + col * (col_w + 40)
-        cy = 296 + row * 44
+        cx = x0 + col * (col_w + col_gap)
+        cy = 190 + row * 34
         ink = SHEET_INKS[i % len(SHEET_INKS)]
-        b.append(f'<rect x="{cx}" y="{cy - 12}" width="13" height="13" fill="{ink}" fill-opacity=".92"/>')
-        b.append(t(cx + 24, cy, f'{i + 1:02d}', 13, 400, .55))
-        b.append(t(cx + 50, cy, html.escape(l.name), 18, 500, .93, 'letter-spacing="-.3"'))
-        b.append(t(f'{cx + col_w:.1f}', cy, f'{l.percent:.1f}%', 18, 400, .93, 'text-anchor="end"'))
-        b.append(t(f'{cx + col_w:.1f}', cy + 17, f'in {l.repo_count} repos', 13, 400, .55, 'text-anchor="end"'))
-        b.append(f'<line x1="{cx}" y1="{cy + 26}" x2="{cx + col_w:.1f}" y2="{cy + 26}" '
-                 'stroke="#262624" stroke-opacity=".18" stroke-width=".8"/>')
+        delay = i * 280
+        b.append(f'<g class="rw" style="animation-delay:{i * 55}ms">')
+        b.append(f'<rect class="sw" style="animation-delay:{delay}ms" x="{cx:.1f}" y="{cy - 10}" width="10" height="10" rx="2" fill="{ink}" fill-opacity=".92"/>')
+        b.append(t(cx + 18, cy, f'{i + 1:02d}', 11.5, 400, .5))
+        b.append(t(cx + 39, cy, html.escape(l.name), 15.5, 600, .93, 'letter-spacing="-.25"'))
+        # Live mini-meter track & fill
+        mx, mw = cx + 148, 84
+        fw = max(4.0, mw * (l.percent / max_pct))
+        b.append(f'<rect x="{mx:.1f}" y="{cy - 7}" width="{mw}" height="4" rx="2" fill="#262624" fill-opacity=".11"/>')
+        b.append(f'<rect class="mb" style="animation-delay:{i * 75}ms,{1400 + delay}ms" x="{mx:.1f}" y="{cy - 7}" width="{fw:.1f}" height="4" rx="2" fill="{ink}" fill-opacity=".88"/>')
+        b.append(t(f'{cx + col_w - 50:.1f}', cy, f'{l.percent:.1f}%', 14.5, 600, .92, 'text-anchor="end"'))
+        b.append(t(f'{cx + col_w:.1f}', cy, f'{l.repo_count}r', 11.5, 400, .55, 'text-anchor="end"'))
+        b.append(f'<line x1="{cx:.1f}" y1="{cy + 12}" x2="{cx + col_w:.1f}" y2="{cy + 12}" '
+                 'stroke="#262624" stroke-opacity=".14" stroke-width=".7"/>')
+        b.append('</g>')
 
-    b.append(f'<line x1="{x0}" y1="478" x2="{x1}" y2="478" {rule}/>')
+    b.append(f'<line x1="{x0}" y1="322" x2="{x1}" y2="322" {rule}/>')
     split = f'{stats.private_repos} private &#183; {stats.public_repos} public'
-    b.append(t(x0, 500, f'{split} &#183; {stats.active_recent_repos} active in the last 90 days', 14, 400, .62))
-    b.append(t(x1, 500, f'updated {stats.updated_date}', 14, 400, .62, 'text-anchor="end"'))
+    b.append(t(x0, 341, f'{split} &#183; {stats.active_recent_repos} active in 90d', 12.5, 400, .62))
+    b.append(t(x1, 341, 'weighted per repo, not by bytes', 12.5, 400, .55, 'text-anchor="end"'))
 
-    style = ('.sg{transform-box:fill-box;transform-origin:left;animation:sg .7s cubic-bezier(.2,.7,.2,1) both}'
-             '@keyframes sg{from{transform:scaleX(0)}}'
-             '@media (prefers-reduced-motion:reduce){.sg{animation:none}}')
+    style = (
+        '.sg{transform-box:fill-box;transform-origin:left;animation:sg .7s cubic-bezier(.2,.7,.2,1) both,br 5.2s ease-in-out infinite}'
+        '.mb{transform-box:fill-box;transform-origin:left;animation:sg .65s cubic-bezier(.2,.7,.2,1) both,mbp 4.8s ease-in-out infinite}'
+        '.rw{animation:rf .45s ease-out both}'
+        '.sw{transform-box:fill-box;transform-origin:center;animation:swp 4.8s ease-in-out infinite}'
+        '.shn{animation:shn 5.5s cubic-bezier(.4,0,.2,1) infinite}'
+        '.live-ring{transform-box:fill-box;transform-origin:center;animation:lr 2.6s ease-out infinite}'
+        '@keyframes sg{from{transform:scaleX(0)}}'
+        '@keyframes rf{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}'
+        '@keyframes br{0%,100%{fill-opacity:.92}50%{fill-opacity:.72}}'
+        '@keyframes mbp{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.92)}}'
+        '@keyframes swp{0%,100%{transform:scale(1)}40%{transform:scale(1.18)}60%{transform:scale(1)}}'
+        '@keyframes shn{0%{transform:translateX(0)}65%,100%{transform:translateX(920px)}}'
+        '@keyframes lr{0%{transform:scale(1);fill-opacity:.45}80%,100%{transform:scale(2.5);fill-opacity:0}}'
+        '@media (prefers-reduced-motion:reduce){.sg,.mb,.rw,.sw,.shn,.live-ring{animation:none}}'
+    )
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}" '
             f'role="img" aria-label="Languages I build with, across public and private repositories">'
             f'<title>Languages I build with</title><style>{style}</style>{"".join(b)}</svg>\n')

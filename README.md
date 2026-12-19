@@ -36,15 +36,15 @@ Refreshed daily across all accessible owned public and private repositories (for
 ### A few things I've built
 
 <p align="center">
-  <a href="https://github.com/alyasewar/shelf-local"><img src="assets/project-shelf.jpg" width="32.4%" alt="01, Rust, Swift, React. Shelf Local: local-first macOS photo organizer with Triage and Print Tone Lab. View repository." /></a>
+  <a href="https://github.com/alyasewar/shelfs"><img src="assets/project-shelfs.jpg" width="32.4%" alt="01, Rust, Swift, React. Shelfs: local-first macOS photo organizer with Triage and Print Tone Lab. View repository." /></a>
   <a href="https://github.com/alyasewar/splits"><img src="assets/project-splits.jpg" width="32.4%" alt="02, TypeScript, Canvas. Splits: private Garmin year-in-review with 24h dials and share studio. View repository." /></a>
-  <a href="https://github.com/alyasewar/hilal"><img src="assets/project-hilal.jpg" width="32.4%" alt="03, Astronomy, Web. Hilal: crescent visibility dial lit from NASA near-side lunar data. View repository." /></a>
+  <a href="https://github.com/alyasewar/marble-shift"><img src="assets/project-marble.jpg" width="32.4%" alt="03, Canvas, Solver. Marble Shift: 96 solver-verified glass marble puzzles across 8 themed worlds. View repository." /></a>
 </p>
 
 <p align="center">
   <sub>
     also built:&nbsp;
-    <a href="https://github.com/alyasewar/marble-shift">marble-shift</a> ·
+    <a href="https://github.com/alyasewar/hilal">hilal</a> ·
     <a href="https://github.com/alyasewar/frequencies">frequencies</a> ·
     <a href="https://github.com/alyasewar/knitware">knitware</a> ·
     <a href="https://github.com/alyasewar/sundry-tracker">sundry-tracker</a> ·
