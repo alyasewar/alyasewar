@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="dl_title dl_desc">
 <title id="dl_title">Languages I build with — public and private studio analytics</title>
-<desc id="dl_desc">Interactive animated dashboard showing 53 repositories (48 private, 5 public), 40 active in the last 90 days, across 21 languages, updated 2026-12-18 UTC.</desc>
+<desc id="dl_desc">Interactive animated dashboard showing 53 repositories (48 private, 5 public), 40 active in the last 90 days, across 21 languages, updated 2026-12-19 UTC.</desc>
 <defs>
 <clipPath id="dl_frameClip"><rect x="0.5" y="0.5" width="899" height="759" rx="20"/></clipPath>
 <linearGradient id="dl_waveA" x1="0" y1="0" x2="1" y2="0">
@@ -174,7 +174,7 @@
   <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#eab308" stroke-width="21" stroke-linecap="round" stroke-dasharray="59.15 464.96" stroke-dashoffset="-120.97" transform="rotate(-90 148.0 294.0)"/>
   <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#a855f7" stroke-width="21" stroke-linecap="round" stroke-dasharray="42.14 464.96" stroke-dashoffset="-207.12" transform="rotate(-90 148.0 294.0)"/>
   <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#f94f15" stroke-width="21" stroke-linecap="round" stroke-dasharray="38.46 464.96" stroke-dashoffset="-276.25" transform="rotate(-90 148.0 294.0)"/>
-  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#0891b2" stroke-width="21" stroke-linecap="round" stroke-dasharray="25.27 464.96" stroke-dashoffset="-341.72" transform="rotate(-90 148.0 294.0)"/>
+  <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#0891b2" stroke-width="21" stroke-linecap="round" stroke-dasharray="25.27 464.96" stroke-dashoffset="-341.71" transform="rotate(-90 148.0 294.0)"/>
   <circle cx="148.0" cy="294.0" r="74.0" fill="none" stroke="#cbd5e1" stroke-width="21" stroke-linecap="round" stroke-dasharray="43.97 464.96" stroke-dashoffset="-393.99" transform="rotate(-90 148.0 294.0)"/>
 <g clip-path="url(#dl_dn_d0)">
   <g class="odo-2" style="--step:-160.48px; animation-delay:0ms">
@@ -439,6 +439,6 @@
   <rect x="800.7" y="683.0" width="32.5" height="21.0" rx="10.5" fill="#f0f0ec" stroke="#e2e2dc" stroke-width="1"/>
   <text x="816.9" y="697.0" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6b7280">+2</text>
   <text x="26" y="741" class="mono" font-size="9.5" fill="#9ca3af">Outlier-resistant · per-repo normalized · 1 MB log cap · recency weighted · excludes forks</text>
-  <text x="874" y="741" text-anchor="end" class="mono" font-size="9.5" fill="#6b7280">Updated 2026-12-18 UTC</text>
+  <text x="874" y="741" text-anchor="end" class="mono" font-size="9.5" fill="#6b7280">Updated 2026-12-19 UTC</text>
 </g>
 </svg>
