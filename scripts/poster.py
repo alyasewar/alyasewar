@@ -109,23 +109,12 @@ def render_poster(stats, shipped=(), hours=None, template: Path = TEMPLATE) -> s
     pct = {l.name: l.percent for l in stats.languages}
     img = base64.b64encode(template.read_bytes()).decode() if template.exists() else ''
 
-    b = [f'''<defs>
-<filter id="ink" x="-2%" y="-2%" width="104%" height="104%" color-interpolation-filters="sRGB">
- <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/>
- <feColorMatrix in="n" type="matrix" result="m" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.1 1.6"/>
- <feComposite in="SourceGraphic" in2="m" operator="in" result="s"/>
- <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="8" result="w"/>
- <feDisplacementMap in="s" in2="w" scale=".7" xChannelSelector="R" yChannelSelector="G" result="d"/>
- <feGaussianBlur in="d" stdDeviation=".12"/>
-</filter>
-<pattern id="screen" width="1.8" height="1.8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
- <circle cx=".9" cy=".9" r=".55" fill="{INK}"/></pattern>
-</defs>''']
+    b = []
     if img:
         b.append(f'<image href="data:image/jpeg;base64,{img}" x="0" y="0" width="{W}" height="{H}" preserveAspectRatio="none"/>')
     else:
         b.append(f'<rect width="{W}" height="{H}" fill="#f3f2ee"/>')
-    b.append('<g style="mix-blend-mode:multiply" filter="url(#ink)">')
+    b.append('<g style="mix-blend-mode:multiply">')
 
     # 1. year
     b.append(_t(122, 93.5, f'&#8226; {year}', 16.5, 400, .86, 'letter-spacing="-.2"'))
@@ -148,8 +137,8 @@ def render_poster(stats, shipped=(), hours=None, template: Path = TEMPLATE) -> s
                 b.append(f'<circle class="dt" style="animation-delay:{m * 85 + rng.randint(0, 160)}ms" '
                          f'cx="{cx:.1f}" cy="{cy:.1f}" r="3.75" fill="{INK}" fill-opacity="{op}"/>')
             else:
-                b.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="3.75" fill="url(#screen)" '
-                         f'fill-opacity="{.7 if n is not None else .3}"/>')
+                b.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="3.3" fill="none" stroke="{INK}" '
+                         f'stroke-width=".8" stroke-opacity="{.32 if n is not None else .14}"/>')
         if n and n > DOTS_PER_MONTH:
             b.append(_t(f'{bx + 15.75:.1f}', 690, f'+{n - DOTS_PER_MONTH}', 10.5, 600, .7, 'text-anchor="middle"'))
     b.append(_t(722, 704, 'one dot = one repo started or updated', 10.5, 400, .55,
@@ -191,3 +180,87 @@ def render_poster(stats, shipped=(), hours=None, template: Path = TEMPLATE) -> s
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
             f'role="img" aria-label="alya. small tools, interactive interfaces, ideas turned into code.">'
             f'<title>alyasewar &#8212; README</title><style>{style}</style>{"".join(b)}</svg>\n')
+
+
+# ------------------------------------------------------- languages sheet ----
+SHEET = Path(__file__).resolve().parent.parent / 'assets' / 'languages-paper.jpg'
+SW, SH = 800, 520
+# Muted print inks, picked from the project cards (charcoal, terracotta, sage, sand).
+SHEET_INKS = ('#2b2b29', '#cf7f62', '#93ab8f', '#c8b48f', '#7f97a3', '#5b4a3f', '#a9542f', '#9a9a94')
+OTHER_INK = '#d8d4cb'
+
+
+def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
+    """'Languages I build with' as a printed paper sheet that matches the poster and cards."""
+    langs = list(stats.languages)[:top]
+    other = max(0.0, 100.0 - sum(l.percent for l in langs))
+    pct = {l.name: l.percent for l in stats.languages}
+    total_langs = len(stats.languages)
+    img = base64.b64encode(paper.read_bytes()).decode() if paper.exists() else ''
+
+    groups = sorted(((sum(pct.get(n, 0.0) for n in names), label) for label, names in CRAFT), reverse=True)
+    lead_share = groups[0][0] if groups else 0.0
+    headline = {
+        'Interactive UI in TypeScript &amp; CSS': 'Mostly interfaces.',
+        'Micro-tools in Python': 'Mostly small tools.',
+        'Systems experiments in Rust &amp; C++': 'Mostly systems code.',
+    }.get(groups[0][1] if groups else '', 'A bit of everything.')
+    lead = groups[0][1].split(' in ')[0].lower() if groups else 'one area'
+    rest = ' and '.join(g[1].replace('&amp;', '/').replace(' / ', '/').lower() for g in groups[1:]) or 'everything else'
+    sub = (f'{lead_share:.0f}% of the code is {lead}. The rest is', f'{rest}. Weighted per repo, not by bytes.')
+
+    def t(x, y, s, size, w=400, op=.95, extra=''):
+        return (f'<text x="{x}" y="{y}" font-family="{SANS}" font-size="{size}" font-weight="{w}" '
+                f'fill="{INK}" fill-opacity="{op}" {extra}>{s}</text>')
+
+    b = []
+    if img:
+        b.append(f'<image href="data:image/jpeg;base64,{img}" width="{SW}" height="{SH}" preserveAspectRatio="none"/>')
+    else:
+        b.append(f'<rect width="{SW}" height="{SH}" fill="#efede8"/>')
+
+    x0, x1 = 56, 744
+    b.append(t(x0, 66, f'languages &#8212; {total_langs} used across {stats.repos_with_code} repos', 14, 400, .8))
+    b.append(t(x0, 118, headline, 44, 700, .93, 'letter-spacing="-1.4"'))
+    b.append(t(x0, 148, sub[0], 15.5, 400, .78))
+    b.append(t(x0, 168, sub[1], 15.5, 400, .78))
+
+    # one printed strip, segments grow in left to right
+    y, h, acc = 196, 30, 0.0
+    segs = [(l.name, l.percent, SHEET_INKS[i % len(SHEET_INKS)]) for i, l in enumerate(langs)]
+    if other >= .05:
+        segs.append(('other', other, OTHER_INK))
+    for i, (name, p, ink) in enumerate(segs):
+        w = (x1 - x0) * p / 100
+        b.append(f'<rect class="sg" style="animation-delay:{i * 70}ms" x="{x0 + (x1 - x0) * acc / 100:.1f}" '
+                 f'y="{y}" width="{max(w - 1.5, .5):.1f}" height="{h}" fill="{ink}" fill-opacity=".92"/>')
+        acc += p
+
+    # ruled two-column index
+    rule = 'stroke="#262624" stroke-opacity=".55" stroke-width=".8"'
+    b.append(f'<line x1="{x0}" y1="262" x2="{x1}" y2="262" {rule}/>')
+    col_w = (x1 - x0 - 40) / 2
+    for i, l in enumerate(langs):
+        col, row = divmod(i, 4)
+        cx = x0 + col * (col_w + 40)
+        cy = 296 + row * 44
+        ink = SHEET_INKS[i % len(SHEET_INKS)]
+        b.append(f'<rect x="{cx}" y="{cy - 12}" width="13" height="13" fill="{ink}" fill-opacity=".92"/>')
+        b.append(t(cx + 24, cy, f'{i + 1:02d}', 13, 400, .55))
+        b.append(t(cx + 50, cy, html.escape(l.name), 18, 500, .93, 'letter-spacing="-.3"'))
+        b.append(t(f'{cx + col_w:.1f}', cy, f'{l.percent:.1f}%', 18, 400, .93, 'text-anchor="end"'))
+        b.append(t(f'{cx + col_w:.1f}', cy + 17, f'in {l.repo_count} repos', 13, 400, .55, 'text-anchor="end"'))
+        b.append(f'<line x1="{cx}" y1="{cy + 26}" x2="{cx + col_w:.1f}" y2="{cy + 26}" '
+                 'stroke="#262624" stroke-opacity=".18" stroke-width=".8"/>')
+
+    b.append(f'<line x1="{x0}" y1="478" x2="{x1}" y2="478" {rule}/>')
+    split = f'{stats.private_repos} private &#183; {stats.public_repos} public'
+    b.append(t(x0, 500, f'{split} &#183; {stats.active_recent_repos} active in the last 90 days', 14, 400, .62))
+    b.append(t(x1, 500, f'updated {stats.updated_date}', 14, 400, .62, 'text-anchor="end"'))
+
+    style = ('.sg{transform-box:fill-box;transform-origin:left;animation:sg .7s cubic-bezier(.2,.7,.2,1) both}'
+             '@keyframes sg{from{transform:scaleX(0)}}'
+             '@media (prefers-reduced-motion:reduce){.sg{animation:none}}')
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}" '
+            f'role="img" aria-label="Languages I build with, across public and private repositories">'
+            f'<title>Languages I build with</title><style>{style}</style>{"".join(b)}</svg>\n')

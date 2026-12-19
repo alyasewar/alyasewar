@@ -79,6 +79,9 @@ class UpdateLanguagesTests(unittest.TestCase):
 
         shipped, hours = ul.poster.collect_public_extras('alyasewar', 'dummy', fake_public_api, now=self.now)
         self.assertEqual([n for _, n in shipped], ['public-tool'])
+        sheet = ul.poster.render_languages_sheet(stats)
+        ET.fromstring(sheet)
+        self.assertNotIn(secret_name, sheet)
         svg = ul.poster.render_poster(stats, shipped, hours)
         ET.fromstring(svg)
         self.assertNotIn(secret_name, svg)
@@ -91,6 +94,7 @@ class UpdateLanguagesTests(unittest.TestCase):
             ET.fromstring(ul.render(stats, theme=theme))
             ET.fromstring(ul.render_header(stats, theme=theme))
         ET.fromstring(ul.poster.render_poster(stats))
+        ET.fromstring(ul.poster.render_languages_sheet(stats))
 
     def test_poster_months_follow_calendar_year(self):
         records = [({'private': True, 'archived': False, 'created_at': '2026-03-05T00:00:00Z',

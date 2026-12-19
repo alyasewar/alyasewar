@@ -19,11 +19,7 @@
 <!-- LANGUAGES:START -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />
-    <img alt="Languages I build with across public and private repositories" src="assets/languages-dark.svg" />
-  </picture>
+  <img alt="Languages I build with across public and private repositories" src="assets/languages.svg" width="100%" />
 </p>
 
 <details>

@@ -3,7 +3,7 @@
 Generates:
   - assets/poster.svg   (paper-poster README header, see scripts/poster.py)
   - assets/header-dark.svg & assets/header-light.svg   (Swiss radial color-beam animated hero banner)
-  - assets/languages-dark.svg & assets/languages-light.svg (+ assets/languages.svg fallback)
+  - assets/languages.svg (paper languages sheet, see scripts/poster.py)
     (Studio analytics dashboard with rolling odometer counters, segmented capsule donut,
      glowing dual-wave activity curve, 5-axis radar, vivid Swiss metric tile, chunky capsule bars,
      and 12-month stacked capsule history)
@@ -1348,11 +1348,7 @@ def build_readme_section() -> str:
     return (
         '\n\n'
         '<p align="center">\n'
-        '  <picture>\n'
-        '    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />\n'
-        '    <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />\n'
-        '    <img alt="Languages I build with across public and private repositories" src="assets/languages-dark.svg" />\n'
-        '  </picture>\n'
+        '  <img alt="Languages I build with across public and private repositories" src="assets/languages.svg" width="100%" />\n'
         '</p>\n\n'
         '<details>\n'
         '<summary><sub>How this is estimated (public + private, outlier-resistant)</sub></summary>\n\n'
@@ -1390,16 +1386,12 @@ def main() -> None:
 
     header_dark = render_header(stats, theme='dark')
     header_light = render_header(stats, theme='light')
-    dash_dark = render(stats, theme='dark')
-    dash_light = render(stats, theme='light')
 
     assets_dir = Path('assets')
     assets_dir.mkdir(exist_ok=True)
     (assets_dir / 'header-dark.svg').write_text(header_dark)
     (assets_dir / 'header-light.svg').write_text(header_light)
-    (assets_dir / 'languages-dark.svg').write_text(dash_dark)
-    (assets_dir / 'languages-light.svg').write_text(dash_light)
-    (assets_dir / 'languages.svg').write_text(dash_dark)
+    (assets_dir / 'languages.svg').write_text(poster.render_languages_sheet(stats))
     (assets_dir / 'poster.svg').write_text(poster.render_poster(stats, shipped, hours))
 
     readme_path.write_text(updated)
