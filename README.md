@@ -1,11 +1,7 @@
 <!-- HEADER:START -->
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img alt="hey, i'm alya — Small tools. Interactive interfaces. Ideas turned into code." src="assets/header-dark.svg" />
-  </picture>
+  <img alt="alya. small tools, interactive interfaces, ideas turned into code." src="assets/poster.svg" width="100%" />
 </p>
 
 <!-- HEADER:END -->
@@ -43,11 +39,16 @@ Refreshed daily across all accessible owned public and private repositories (for
 
 ### A few things I've built
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| 🎮 [OBS Input Visualizer](https://github.com/alyasewar/obs-gamepad-view) | Live controller, keyboard, and mouse overlays for OBS on macOS. | C++ |
-| 🖼️ [Etsy Image Puller](https://github.com/alyasewar/etsy-image-downloader) | Preview, select, and download listing images as a ZIP. | Python |
-| 🌐 [PM Website](https://github.com/alyasewar/pm-website) | A project website demo. Archived, with a [live preview](https://alyasewar.github.io/pm-website/). | HTML · CSS · JavaScript |
+<p align="center">
+  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/project-obs.jpg" width="100%" alt="01, C++ / macOS. OBS Input Visualizer: live controller, keyboard, and mouse overlays for OBS on macOS. View repository." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alyasewar/etsy-image-downloader"><img src="assets/project-etsy.jpg" width="100%" alt="02, Python / Utility. Etsy Image Puller: preview, select, and download listing images as a ZIP. View repository." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/alyasewar/pm-website"><img src="assets/project-pm.jpg" width="100%" alt="03, HTML, CSS, JS / Archive. PM Website: a project website demo, archived, with a live preview." /></a>
+  <br /><sub><a href="https://alyasewar.github.io/pm-website/">live preview ↗</a> · <a href="https://github.com/alyasewar/pm-website">repo ↗</a></sub>
+</p>
 
 ---
 
