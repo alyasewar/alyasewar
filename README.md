@@ -36,14 +36,21 @@ Refreshed daily across all accessible owned public and private repositories (for
 ### A few things I've built
 
 <p align="center">
-  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/project-obs.jpg" width="100%" alt="01, C++ / macOS. OBS Input Visualizer: live controller, keyboard, and mouse overlays for OBS on macOS. View repository." /></a>
+  <a href="https://github.com/alyasewar/shelf-local"><img src="assets/project-shelf.jpg" width="32.4%" alt="01, Rust, Swift, React. Shelf Local: local-first macOS photo organizer with Triage and Print Tone Lab. View repository." /></a>
+  <a href="https://github.com/alyasewar/splits"><img src="assets/project-splits.jpg" width="32.4%" alt="02, TypeScript, Canvas. Splits: private Garmin year-in-review with 24h dials and share studio. View repository." /></a>
+  <a href="https://github.com/alyasewar/hilal"><img src="assets/project-hilal.jpg" width="32.4%" alt="03, Astronomy, Web. Hilal: crescent visibility dial lit from NASA near-side lunar data. View repository." /></a>
 </p>
+
 <p align="center">
-  <a href="https://github.com/alyasewar/etsy-image-downloader"><img src="assets/project-etsy.jpg" width="100%" alt="02, Python / Utility. Etsy Image Puller: preview, select, and download listing images as a ZIP. View repository." /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/alyasewar/pm-website"><img src="assets/project-pm.jpg" width="100%" alt="03, HTML, CSS, JS / Archive. PM Website: a project website demo, archived, with a live preview." /></a>
-  <br /><sub><a href="https://alyasewar.github.io/pm-website/">live preview ↗</a> · <a href="https://github.com/alyasewar/pm-website">repo ↗</a></sub>
+  <sub>
+    also built:&nbsp;
+    <a href="https://github.com/alyasewar/marble-shift">marble-shift</a> ·
+    <a href="https://github.com/alyasewar/frequencies">frequencies</a> ·
+    <a href="https://github.com/alyasewar/knitware">knitware</a> ·
+    <a href="https://github.com/alyasewar/sundry-tracker">sundry-tracker</a> ·
+    <a href="https://github.com/alyasewar/liquid-glass-lab">liquid-glass-lab</a> ·
+    <a href="https://github.com/alyasewar/fuel">fuel</a>
+  </sub>
 </p>
 
 ---
