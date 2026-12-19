@@ -38,14 +38,13 @@ Refreshed daily across all accessible owned public and private repositories (for
 <!-- LANGUAGES:END -->
 
 <p align="center">
-  <img src="assets/built-heading.svg" width="100%" alt="a few things I've built" />
-  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/built-obs.svg" width="100%" alt="OBS Input Visualizer: live controller, keyboard and mouse overlays for OBS on macOS. C++." /></a>
-  <a href="https://github.com/alyasewar/etsy-image-downloader"><img src="assets/built-etsy.svg" width="100%" alt="Etsy Image Puller: preview, select, and download listing images as a ZIP. Python." /></a>
-  <a href="https://github.com/alyasewar/pm-website"><img src="assets/built-pm.svg" width="100%" alt="PM Website: a project website demo, archived. HTML, CSS, JavaScript." /></a>
+  <img src="assets/built.svg" width="100%" alt="A few things I've built: OBS Input Visualizer (C++), Etsy Image Puller (Python), PM Website (HTML, CSS, JS)." />
 </p>
 
-<p align="center"><sub><a href="https://alyasewar.github.io/pm-website/">pm website live preview ↗</a></sub></p>
-
----
-
-<p align="center"><sub>alyasewar · build something useful, make it feel good.</sub></p>
+<p align="center">
+  <sub>open the repo ↗&nbsp;
+  <a href="https://github.com/alyasewar/obs-gamepad-view">OBS Input Visualizer</a> ·
+  <a href="https://github.com/alyasewar/etsy-image-downloader">Etsy Image Puller</a> ·
+  <a href="https://github.com/alyasewar/pm-website">PM Website</a>
+  (<a href="https://alyasewar.github.io/pm-website/">live preview</a>)</sub>
+</p>
