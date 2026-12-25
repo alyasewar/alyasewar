@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="276" viewBox="0 0 900 276" role="img" aria-labelledby="hd_title hd_desc">
 <title id="hd_title">hey, i'm alya — interactive profile header</title>
-<desc id="hd_desc">Editorial radial color-beam banner showing 52 public and private repositories across 18 languages.</desc>
+<desc id="hd_desc">Editorial radial color-beam banner showing 62 public and private repositories across 18 languages.</desc>
 <defs>
 <linearGradient id="hd_bg" x1="0" y1="0" x2="1" y2="1">
   <stop offset="0%" stop-color="#0b0c10"/>
@@ -142,11 +142,11 @@
   <rect x="34" y="196" width="104" height="44" rx="12" fill="rgba(255,255,255,0.055)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
 <g clip-path="url(#hd_k1_d0)">
   <g class="odo-a" style="--step:-70.80px; animation-delay:0ms">
-    <text x="50.65" y="224.00" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">5</text>
-    <text x="50.65" y="241.70" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">6</text>
-    <text x="50.65" y="259.40" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">7</text>
-    <text x="50.65" y="277.10" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">8</text>
-    <text x="50.65" y="294.80" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">5</text>
+    <text x="50.65" y="224.00" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">6</text>
+    <text x="50.65" y="241.70" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">7</text>
+    <text x="50.65" y="259.40" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">8</text>
+    <text x="50.65" y="277.10" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">9</text>
+    <text x="50.65" y="294.80" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">6</text>
   </g>
 </g>
 <g clip-path="url(#hd_k1_d1)">
@@ -162,11 +162,11 @@
   <rect x="148" y="196" width="124" height="44" rx="12" fill="rgba(255,255,255,0.055)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
 <g clip-path="url(#hd_k2_d0)">
   <g class="odo-b" style="--step:-70.80px; animation-delay:0ms">
-    <text x="164.65" y="224.00" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">3</text>
-    <text x="164.65" y="241.70" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">4</text>
-    <text x="164.65" y="259.40" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">5</text>
-    <text x="164.65" y="277.10" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">6</text>
-    <text x="164.65" y="294.80" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">3</text>
+    <text x="164.65" y="224.00" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">4</text>
+    <text x="164.65" y="241.70" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">5</text>
+    <text x="164.65" y="259.40" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">6</text>
+    <text x="164.65" y="277.10" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">7</text>
+    <text x="164.65" y="294.80" text-anchor="middle" class="mono" font-size="15" font-weight="700" fill="#f8fafc">4</text>
   </g>
 </g>
 <g clip-path="url(#hd_k2_d1)">
