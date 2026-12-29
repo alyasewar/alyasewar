@@ -14,12 +14,12 @@
 
 ---
 
-### Languages I build with
+### Languages
 
 <!-- LANGUAGES:START -->
 
 <p align="center">
-  <img alt="Languages I build with across public and private repositories" src="assets/languages.svg" width="100%" />
+  <img alt="Languages used across public and private repositories" src="assets/languages.svg" width="100%" />
 </p>
 
 <details>
@@ -33,7 +33,7 @@ Refreshed daily across all accessible owned public and private repositories (for
 
 <!-- LANGUAGES:END -->
 
-### A few things I've built
+### Projects
 
 <p align="center">
   <a href="https://github.com/alyasewar/shelfs"><img src="assets/project-shelfs.jpg" width="32.4%" alt="01, Rust, Swift, React. Shelfs: local-first macOS photo organizer with Triage and Print Tone Lab. View repository." /></a>
@@ -43,8 +43,8 @@ Refreshed daily across all accessible owned public and private repositories (for
 
 <p align="center">
   <sub>
-    also built:&nbsp;
-    <a href="https://github.com/alyasewar/hilal">hilal</a> ·
+    also:&nbsp;
+    <a href="https://github.com/alyasewar/obs-gamepad-view">gamepad view</a> ·
     <a href="https://github.com/alyasewar/frequencies">frequencies</a> ·
     <a href="https://github.com/alyasewar/knitware">knitware</a> ·
     <a href="https://github.com/alyasewar/sundry-tracker">sundry-tracker</a> ·
@@ -53,6 +53,3 @@ Refreshed daily across all accessible owned public and private repositories (for
   </sub>
 </p>
 
----
-
-<p align="center"><sub>alyasewar · build something useful, make it feel good.</sub></p>
