@@ -1180,7 +1180,7 @@ def render(stats: ProfileStats, theme: str = 'dark') -> str:
 
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="{p}title {p}desc">',
-        f'<title id="{p}title">Languages I build with — public and private studio analytics</title>',
+        f'<title id="{p}title">Languages — public and private studio analytics</title>',
         f'<desc id="{p}desc">Interactive animated dashboard showing {total_repos} repositories ({stats.private_repos} private, {stats.public_repos} public), {stats.active_recent_repos} active in the last 90 days, across {len(stats.languages)} languages, updated {stats.updated_date} UTC.</desc>',
         '<defs>',
         *defs,
@@ -1350,7 +1350,7 @@ def build_readme_section() -> str:
     return (
         '\n\n'
         '<p align="center">\n'
-        '  <img alt="Languages I build with across public and private repositories" src="assets/languages.svg" width="100%" />\n'
+        '  <img alt="Languages used across public and private repositories" src="assets/languages.svg" width="100%" />\n'
         '</p>\n\n'
         '<details>\n'
         '<summary><sub>How this is estimated (public + private, outlier-resistant)</sub></summary>\n\n'

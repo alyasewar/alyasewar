@@ -191,23 +191,11 @@ OTHER_INK = '#d8d4cb'
 
 
 def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
-    """'Languages I build with' as a compact, gently animated printed paper sheet."""
+    """Languages as a compact, gently animated printed paper sheet."""
     langs = list(stats.languages)[:top]
     other = max(0.0, 100.0 - sum(l.percent for l in langs))
-    pct = {l.name: l.percent for l in stats.languages}
     total_langs = len(stats.languages)
     img = base64.b64encode(paper.read_bytes()).decode() if paper.exists() else ''
-
-    groups = sorted(((sum(pct.get(n, 0.0) for n in names), label) for label, names in CRAFT), reverse=True)
-    lead_share = groups[0][0] if groups else 0.0
-    headline = {
-        'Interactive UI in TypeScript &amp; CSS': 'Mostly interfaces.',
-        'Micro-tools in Python': 'Mostly small tools.',
-        'Systems experiments in Rust &amp; C++': 'Mostly systems code.',
-    }.get(groups[0][1] if groups else '', 'A bit of everything.')
-    lead = groups[0][1].split(' in ')[0].lower() if groups else 'one area'
-    rest = ' and '.join(g[1].replace('&amp;', '/').replace(' / ', '/').lower() for g in groups[1:]) or 'everything else'
-    sub = f'{lead_share:.0f}% {lead} &#183; the rest is {rest}.'
 
     def t(x, y, s, size, w=400, op=.95, extra=''):
         return (f'<text x="{x}" y="{y}" font-family="{SANS}" font-size="{size}" font-weight="{w}" '
@@ -231,13 +219,12 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
         b.append(f'<rect width="{SW}" height="{SH}" fill="#efede8"/>')
 
     # Compact header row + awake live sync dot
-    b.append(t(x0, 40, f'languages &#8212; {total_langs} used across {stats.repos_with_code} repos', 12.5, 500, .68))
+    b.append(t(x0, 40, f'{total_langs} used across {stats.repos_with_code} repos', 12.5, 500, .68))
     b.append('<circle class="live-ring" cx="634" cy="35.5" r="4" fill="#4f8a5b" fill-opacity=".35"/>')
     b.append('<circle class="live-dot" cx="634" cy="35.5" r="3" fill="#4f8a5b"/>')
     b.append(t(x1, 40, f'updated {stats.updated_date}', 12.5, 400, .64, 'text-anchor="end"'))
 
-    b.append(t(x0, 80, headline, 34, 700, .94, 'letter-spacing="-1.1"'))
-    b.append(t(x0, 104, sub, 13.5, 400, .7))
+    b.append(t(x0, 92, 'Languages', 38, 700, .94, 'letter-spacing="-1.1"'))
 
     # Printed proportion strip with staggered grow-in, gentle wave, and sweeping paper sheen
     y, h, acc = 124, 24, 0.0
@@ -269,7 +256,7 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
         b.append(f'<g class="rw" style="animation-delay:{i * 55}ms">')
         b.append(f'<rect class="sw" style="animation-delay:{delay}ms" x="{cx:.1f}" y="{cy - 10}" width="10" height="10" rx="2" fill="{ink}" fill-opacity=".92"/>')
         b.append(t(cx + 18, cy, f'{i + 1:02d}', 11.5, 400, .5))
-        b.append(t(cx + 39, cy, html.escape(l.name), 15.5, 600, .93, 'letter-spacing="-.25"'))
+        b.append(t(cx + 39, cy, html.escape(l.name.replace(' Notebook', '')), 15.5, 600, .93, 'letter-spacing="-.25"'))
         # Live mini-meter track & fill
         mx, mw = cx + 148, 84
         fw = max(4.0, mw * (l.percent / max_pct))
@@ -300,5 +287,5 @@ def render_languages_sheet(stats, paper: Path = SHEET, top: int = 8) -> str:
         '@media (prefers-reduced-motion:reduce){.sg,.mb,.sw,.shn,.live-ring{animation:none}}'
     )
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {SW} {SH}" width="{SW}" height="{SH}" '
-            f'role="img" aria-label="Languages I build with, across public and private repositories">'
-            f'<title>Languages I build with</title><style>{style}</style>{"".join(b)}</svg>\n')
+            f'role="img" aria-label="Languages used across public and private repositories">'
+            f'<title>Languages</title><style>{style}</style>{"".join(b)}</svg>\n')
