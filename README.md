@@ -44,7 +44,7 @@ Refreshed daily across all accessible owned public and private repositories (for
 <p align="center">
   <a href="https://github.com/alyasewar/sundry-tracker"><img src="assets/shot-sundry.jpg" width="32.4%" alt="A 3D garden with washing on a line and the time it will be dry. View repository." /></a>
   <a href="https://github.com/alyasewar/frequencies"><img src="assets/shot-frequencies.jpg" width="32.4%" alt="A dotted globe that tunes live radio stations. View repository." /></a>
-  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/shot-gamepad.jpg" width="32.4%" alt="Six game controllers drawn in different finishes. View repository." /></a>
+  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/shot-gamepad.jpg" width="32.4%" alt="Eight game controllers drawn in different finishes. View repository." /></a>
 </p>
 
 - **[Sundry](https://github.com/alyasewar/sundry-tracker)** works out when your washing will be dry, from real sun, shade and Penman's evaporation equation.
