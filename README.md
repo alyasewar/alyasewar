@@ -36,6 +36,10 @@ Refreshed daily across all accessible owned public and private repositories (for
 ### Projects
 
 <p align="center">
+  <a href="https://github.com/alyasewar/seh-showcase"><img src="assets/project-capstone.jpg" width="98.6%" alt="Capstone, Next.js, PostgreSQL. Smart Exchange Hub: one shared record for each company a UAE exchange house pays salaries for, in place of paper, chat and notebooks. Built by a team of six. View repository." /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/alyasewar/shelfs"><img src="assets/project-shelfs.jpg" width="32.4%" alt="01, Rust, Swift, React. Shelfs: local-first macOS photo organizer with Triage and Print Tone Lab. View repository." /></a>
   <a href="https://github.com/alyasewar/splits"><img src="assets/project-splits.jpg" width="32.4%" alt="02, TypeScript, Canvas. Splits: private Garmin year-in-review with 24h dials and share studio. View repository." /></a>
   <a href="https://github.com/alyasewar/marble-shift"><img src="assets/project-marble.jpg" width="32.4%" alt="03, Canvas, Solver. Marble Shift: 96 solver-verified glass marble puzzles across 8 themed worlds. View repository." /></a>
@@ -50,5 +54,5 @@ Refreshed daily across all accessible owned public and private repositories (for
 <p align="center">
   <a href="https://github.com/alyasewar/fuel"><img src="assets/project-fuel.jpg" width="32.4%" alt="07, TypeScript, React. Fuel: every UAE petrol price since 2015, and how closely it follows oil. View repository." /></a>
   <a href="https://github.com/alyasewar/liquid-glass-lab"><img src="assets/project-glass.jpg" width="32.4%" alt="08, Swift, Metal. Liquid Glass Lab: glass that really bends light, and springs you can throw. View repository." /></a>
-  <a href="https://github.com/alyasewar/knitware"><img src="assets/project-knitware.jpg" width="32.4%" alt="09, TypeScript, Canvas. Knitware: draw a motif and see it knitted, down to every stitch. View repository." /></a>
+  <a href="https://github.com/alyasewar/knitware"><img src="assets/project-knitware.jpg" width="32.4%" alt="09, TypeScript, WebGL. Knitware: draw a motif, or read one from a photo, and see it knitted. View repository." /></a>
 </p>
