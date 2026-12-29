@@ -48,7 +48,7 @@ Refreshed daily across all accessible owned public and private repositories (for
 </p>
 
 <p align="center">
-  <a href="https://github.com/alyasewar/fuel"><img src="assets/project-fuel.jpg" width="32.4%" alt="07, TypeScript, React. Fuel: every UAE petrol price since 2015, as a road you can drive along. View repository." /></a>
+  <a href="https://github.com/alyasewar/fuel"><img src="assets/project-fuel.jpg" width="32.4%" alt="07, TypeScript, React. Fuel: every UAE petrol price since 2015, and how closely it follows oil. View repository." /></a>
   <a href="https://github.com/alyasewar/liquid-glass-lab"><img src="assets/project-glass.jpg" width="32.4%" alt="08, Swift, Metal. Liquid Glass Lab: glass that really bends light, and springs you can throw. View repository." /></a>
   <a href="https://github.com/alyasewar/knitware"><img src="assets/project-knitware.jpg" width="32.4%" alt="09, TypeScript, Canvas. Knitware: draw a motif and see it knitted, down to every stitch. View repository." /></a>
 </p>
