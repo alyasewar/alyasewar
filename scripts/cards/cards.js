@@ -67,22 +67,15 @@ function gamepad(c) {
 }
 
 function fuel(c) {
-  ring(c, 142, 128, 0, 22, 0, 360, RED); run(c, circle(142, 128, 22.5), { w: 1.4 });
-  const tops = [262, 250, 268, 240, 214, 226, 196, 172, 186, 204, 182, 158, 166], w = 24, x0 = 106;
+  const tops = [252, 264, 238, 244, 214, 190, 148, 118, 172, 196, 186, 154, 182], w = 24, x0 = 106;
   tops.forEach((y, i) => { const p = box(x0 + i * 27, y, w, 334 - y, 2);
-    if (i % 3 === 1) cross(c, p, GOLD, { size: 4.8, ground: '#ecd9a4', box: [x0 + i * 27, y, w, 336 - y] }); else satin(c, p, i === 7 ? RED : i % 3 ? GREEN : GOLD, { angle: 90 + (i % 2 ? 3 : -3) });
+    if (i % 3 === 1) cross(c, p, GOLD, { size: 4.8, ground: '#ecd9a4', box: [x0 + i * 27, y, w, 336 - y] }); else satin(c, p, i % 3 ? GREEN : GOLD, { angle: 90 + (i % 2 ? 3 : -3) });
     run(c, p, { w: 1.3 }); });
   const mid = tops.map((y, i) => [x0 + i * 27 + w / 2, y - 5]);
-  let d = `M88 262L${mid[0]}`; for (let i = 1; i < mid.length; i++) { const [a, b] = [mid[i - 1], mid[i]], m = (a[0] + b[0]) / 2; d += `C${m} ${a[1]} ${m} ${b[1]} ${b[0]} ${b[1]}`; }
+  let d = `M88 246L${mid[0]}`; for (let i = 1; i < mid.length; i++) { const [a, b] = [mid[i - 1], mid[i]], m = (a[0] + b[0]) / 2; d += `C${m} ${a[1]} ${m} ${b[1]} ${b[0]} ${b[1]}`; }
   cord(c, d.replace(/,/g, ' ') + 'H466', { w: 7.5, centre: WHITE });
-  // the car, on the seventh column's slope
-  c.save(); c.translate(296, 171); c.rotate(-0.28);
-  const car = path('M-40 -2Q-42 -18 -26 -20L-16 -38Q-13 -42 -7 -42H12Q18 -42 22 -37L32 -21Q46 -19 45 -2z');
-  satin(c, car, BLUE, { angle: 4, box: [-60, -60, 120, 80] }); 
-  for (const p of [path('M-15 -21L-8 -35H1V-21z'), path('M6 -21V-35H13L23 -21z')]) { satin(c, p, WHITE, { angle: 90, box: [-60, -60, 120, 80] }); run(c, p, { w: 1 }); }
-  run(c, car, { w: 1.6 });
-  for (const x of [-22, 25]) eyelet(c, x, 0, 10.5, INK, WHITE);
-  c.restore();
+  // the highest month, marked
+  run(c, path(`M96 ${mid[7][1]}H${mid[7][0] - 14}`), { w: 1.4, alpha: 0.75 }); eyelet(c, mid[7][0], mid[7][1], 12, RED, WHITE);
 }
 
 function glass(c) {
@@ -134,7 +127,7 @@ export const cards = {
   frequencies: { top: '04 — TypeScript · Web Audio', title: 'Frequencies', text: 'Live radio from all over the world, on a globe or an FM dial.', draw: frequencies },
   sundry: { top: '05 — React · Three.js', title: 'Sundry', text: 'Works out when your washing will be dry, from the sun on your line.', draw: sundry },
   gamepad: { top: '06 — C++ · Swift · JavaScript', title: 'Gamepad View', text: 'Shows your controller live on stream, for OBS and Joy-Con 2.', draw: gamepad },
-  fuel: { top: '07 — TypeScript · React', title: 'Fuel', text: 'Every UAE petrol price since 2015, as a road you can drive along.', draw: fuel },
+  fuel: { top: '07 — TypeScript · React', title: 'Fuel', text: 'Every UAE petrol price since 2015, and how closely it follows oil.', draw: fuel },
   glass: { top: '08 — Swift · Metal', title: 'Liquid Glass Lab', text: 'Glass that really bends light, and springs you can throw.', draw: glass },
   knitware: { top: '09 — TypeScript · Canvas', title: 'Knitware', text: 'Draw a motif and see it knitted, down to every stitch.', draw: knitware },
 };
