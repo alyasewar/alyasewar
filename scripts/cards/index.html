@@ -2,8 +2,10 @@
 <style>body{margin:24px;display:flex;flex-wrap:wrap;gap:16px;background:#fff}canvas{width:560px;height:590px}</style>
 <script type="module">
 import { cards, drawCard } from './cards.js';
+import { drawCapstone } from './capstone.js';
 const blank = new Image(); blank.src = 'blank.png'; await blank.decode();
 await Promise.all(['500 16px "Maple Mono"', '700 41px "Uncut Sans Variable"', '450 20px "Uncut Sans Variable"'].map((f) => document.fonts.load(f)));
+const wide = document.createElement('canvas'); wide.id = 'capstone'; document.body.append(wide); drawCapstone(wide, blank);
 for (const name in cards) { const el = document.createElement('canvas'); el.id = name; document.body.append(el); drawCard(el, name, blank); }
 window.done = true;
 </script>

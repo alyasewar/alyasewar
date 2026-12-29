@@ -129,7 +129,7 @@ export const cards = {
   gamepad: { top: '06 — C++ · Swift · JavaScript', title: 'Gamepad View', text: 'Shows your controller live on stream, for OBS and Joy-Con 2.', draw: gamepad },
   fuel: { top: '07 — TypeScript · React', title: 'Fuel', text: 'Every UAE petrol price since 2015, and how closely it follows oil.', draw: fuel },
   glass: { top: '08 — Swift · Metal', title: 'Liquid Glass Lab', text: 'Glass that really bends light, and springs you can throw.', draw: glass },
-  knitware: { top: '09 — TypeScript · Canvas', title: 'Knitware', text: 'Draw a motif and see it knitted, down to every stitch.', draw: knitware },
+  knitware: { top: '09 — TypeScript · WebGL', title: 'Knitware', text: 'Draw a motif, or read one from a photo, and see it knitted.', draw: knitware },
 };
 export function drawCard(canvas, name, blank) {
   const k = 4, card = cards[name], c = canvas.getContext('2d'); canvas.width = 560 * k; canvas.height = 590 * k; c.scale(k, k);
