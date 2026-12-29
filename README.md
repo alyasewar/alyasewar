@@ -42,14 +42,15 @@ Refreshed daily across all accessible owned public and private repositories (for
 </p>
 
 <p align="center">
-  <sub>
-    also:&nbsp;
-    <a href="https://github.com/alyasewar/obs-gamepad-view">gamepad view</a> ·
-    <a href="https://github.com/alyasewar/frequencies">frequencies</a> ·
-    <a href="https://github.com/alyasewar/knitware">knitware</a> ·
-    <a href="https://github.com/alyasewar/sundry-tracker">sundry-tracker</a> ·
-    <a href="https://github.com/alyasewar/liquid-glass-lab">liquid-glass-lab</a> ·
-    <a href="https://github.com/alyasewar/fuel">fuel</a>
-  </sub>
+  <a href="https://github.com/alyasewar/sundry-tracker"><img src="assets/shot-sundry.jpg" width="32.4%" alt="A 3D garden with washing on a line and the time it will be dry. View repository." /></a>
+  <a href="https://github.com/alyasewar/frequencies"><img src="assets/shot-frequencies.jpg" width="32.4%" alt="A dotted globe that tunes live radio stations. View repository." /></a>
+  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/shot-gamepad.jpg" width="32.4%" alt="Eight game controllers drawn in different finishes. View repository." /></a>
 </p>
+
+- **[Sundry](https://github.com/alyasewar/sundry-tracker)** works out when your washing will be dry, from real sun, shade and Penman's evaporation equation.
+- **[Frequencies](https://github.com/alyasewar/frequencies)** is a globe you spin to tune live radio.
+- **[Gamepad View](https://github.com/alyasewar/obs-gamepad-view)** shows your controller live on stream.
+- **[Knitware](https://github.com/alyasewar/knitware)** turns a drawn motif into knitted fabric.
+- **[Fuel](https://github.com/alyasewar/fuel)** has every UAE petrol price since 2015, in English and Arabic.
+- **[Liquid Glass Lab](https://github.com/alyasewar/liquid-glass-lab)** is a Mac playground for springs and glass.
 
