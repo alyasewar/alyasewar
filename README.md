@@ -42,15 +42,13 @@ Refreshed daily across all accessible owned public and private repositories (for
 </p>
 
 <p align="center">
-  <a href="https://github.com/alyasewar/sundry-tracker"><img src="assets/shot-sundry.jpg" width="32.4%" alt="A 3D garden with washing on a line and the time it will be dry. View repository." /></a>
-  <a href="https://github.com/alyasewar/frequencies"><img src="assets/shot-frequencies.jpg" width="32.4%" alt="A dotted globe that tunes live radio stations. View repository." /></a>
-  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/shot-gamepad.jpg" width="32.4%" alt="Eight game controllers drawn in different finishes. View repository." /></a>
+  <a href="https://github.com/alyasewar/frequencies"><img src="assets/project-frequencies.jpg" width="32.4%" alt="04, TypeScript, Web Audio. Frequencies: live radio from all over the world, on a globe or an FM dial. View repository." /></a>
+  <a href="https://github.com/alyasewar/sundry-tracker"><img src="assets/project-sundry.jpg" width="32.4%" alt="05, React, Three.js. Sundry: works out when your washing will be dry, from the sun on your line. View repository." /></a>
+  <a href="https://github.com/alyasewar/obs-gamepad-view"><img src="assets/project-gamepad.jpg" width="32.4%" alt="06, C++, Swift, JavaScript. Gamepad View: shows your controller live on stream, for OBS and Joy-Con 2. View repository." /></a>
 </p>
 
-- **[Sundry](https://github.com/alyasewar/sundry-tracker)** works out when your washing will be dry, from real sun, shade and Penman's evaporation equation.
-- **[Frequencies](https://github.com/alyasewar/frequencies)** is a globe you spin to tune live radio.
-- **[Gamepad View](https://github.com/alyasewar/obs-gamepad-view)** shows your controller live on stream.
-- **[Knitware](https://github.com/alyasewar/knitware)** turns a drawn motif into knitted fabric.
-- **[Fuel](https://github.com/alyasewar/fuel)** has every UAE petrol price since 2015, in English and Arabic.
-- **[Liquid Glass Lab](https://github.com/alyasewar/liquid-glass-lab)** is a Mac playground for springs and glass.
-
+<p align="center">
+  <a href="https://github.com/alyasewar/fuel"><img src="assets/project-fuel.jpg" width="32.4%" alt="07, TypeScript, React. Fuel: every UAE petrol price since 2015, as a road you can drive along. View repository." /></a>
+  <a href="https://github.com/alyasewar/liquid-glass-lab"><img src="assets/project-glass.jpg" width="32.4%" alt="08, Swift, Metal. Liquid Glass Lab: glass that really bends light, and springs you can throw. View repository." /></a>
+  <a href="https://github.com/alyasewar/knitware"><img src="assets/project-knitware.jpg" width="32.4%" alt="09, TypeScript, Canvas. Knitware: draw a motif and see it knitted, down to every stitch. View repository." /></a>
+</p>
